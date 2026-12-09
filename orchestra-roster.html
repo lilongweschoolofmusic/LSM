@@ -5,16 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Meet the musicians of LSM Open Orchestra and explore the orchestra by instrument section.">
   <title>LSM Open Orchestra Roster | Lilongwe School of Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: light dark;
       --navy: #1e2a4a;
       --ink: #171717;
       --muted: #626262;
-      --gold: #c8a84b;
+      --gold: #6f9db3;
       --line: #c9c9c9;
       --paper: #fff;
-      --warm: #f5efe5;
+      --warm: #eaf1f4;
     }
     html { scrollbar-width: thin; scrollbar-color: transparent transparent; }
     html.scrollbar-visible { scrollbar-color: rgba(12,24,41,.55) transparent; }
@@ -60,7 +63,7 @@
     .musician-list li { padding: .12rem 0; color: #333; font-size: .8rem; line-height: 1.45; }
     .back-row { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
     .back-row a { color: var(--navy); font-size: .84rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    .footer-intro-band { padding: 34px 5%; background: #f3e9d9; color: var(--navy); }
+    .footer-intro-band { padding: 34px 5%; background: #eaf1f4; color: var(--navy); }
     .footer-intro-inner { width: min(1200px, 100%); margin: auto; display: grid; grid-template-columns: minmax(130px, 180px) minmax(0, 1fr) minmax(190px, .8fr); align-items: center; gap: 2rem; }
     .footer-monogram { width: 140px; height: 140px; object-fit: contain; }
     .footer-intro-copy h2 { margin: 0 0 .55rem; font-family: Arial, Helvetica, sans-serif; font-size: clamp(1.2rem, 2vw, 1.65rem); }
@@ -123,19 +126,24 @@
     }
     @media(max-width: 360px) { .footer-grid { grid-template-columns: minmax(0, 1fr); } }
   </style>
+  <link rel="stylesheet" href="site-editorial.css">
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
+<body class="roster-page">
+  <div class="site-network-bar"><div class="site-network-inner"><span>Lilongwe School of Music</span><span>Lilongwe, Malawi</span></div></div>
+  <header class="site-global-header">
+    <div class="site-global-header-inner">
       <div class="brand-group">
-        <a class="brand" href="index.html" aria-label="Lilongwe School of Music home">
+        <a class="site-global-brand" href="index.html" aria-label="Lilongwe School of Music home">
           <img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music">
         </a>
         <a class="header-whatsapp" href="https://wa.me/265981448075?text=Hello%20from%20LSM%20website" target="_blank" rel="noopener noreferrer" aria-label="Contact LSM on WhatsApp">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
         </a>
       </div>
-      <a class="home-link" href="index.html#open-orchestra">← Back to LSM Open Orchestra</a>
+      <nav class="site-global-nav" aria-label="Main navigation">
+        <a href="index.html#upcoming-events">Concerts</a><a href="videos.html">Videos</a><a href="index.html#programs">Programs</a><a href="index.html#leadership">Our people</a><a href="index.html#booking">Contact</a>
+      </nav>
+      <div class="site-global-actions"><a href="portal.html">Student portal</a><a href="index.html#admissions">Enrol now</a></div>
     </div>
   </header>
 
@@ -150,7 +158,7 @@
     </div>
   </section>
 
-  <main>
+  <main class="site-page-main">
     <p class="roster-note">Musicians and principal positions are listed by instrument section.</p>
     <div class="roster-grid">
       <div class="roster-column">
@@ -214,7 +222,7 @@
 
   <section class="footer-intro-band" aria-label="Support Lilongwe School of Music">
     <div class="footer-intro-inner">
-      <img class="footer-monogram" src="Monograms/LSM Monogram (2).png" alt="Lilongwe School of Music monogram">
+      <img class="footer-monogram" src="Monograms/LSM Monogram (1).png" alt="Lilongwe School of Music monogram">
       <div class="footer-intro-copy">
         <h2>Music education. Shared ambition. A global outlook.</h2>
         <p>Lilongwe School of Music brings together music education, performance and ensemble opportunities in Malawi.</p>

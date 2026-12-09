@@ -15,6 +15,7 @@
 
 <!-- Canonical -->
 <link rel="canonical" href="https://lilongweschoolofmusic.github.io/LSM/">
+<link rel="preload" as="image" href="Images/Background%20186%20optimized.jpg" fetchpriority="high">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Lilongwe School of Music | Music Lessons in Malawi">
@@ -25,7 +26,6 @@
 <!-- GEO -->
 <meta name="geo.region" content="MW">
 <meta name="geo.placename" content="Lilongwe">
-
 <!-- Structured Data -->
 <script type="application/ld+json">
 {
@@ -50,16 +50,16 @@
   --cobalt: #122240;
   --blue: #1a3561;
   --steel: #2b4d8f;
-  --gold: #c8a84b;
-  --gold2: #dfc06a;
-  --gold3: #f0d99a;
-  --cream: #f7f4ec;
-  --off: #edeae0;
-  --mist: #d6d2c6;
+  --gold: #6f9db3;
+  --gold2: #8db4c6;
+  --gold3: #b7d1dc;
+  --cream: #f3f6f7;
+  --off: #e8edf0;
+  --mist: #cbd6dc;
   --text: #1c1e2a;
   --mid: #4a566a;
   --light: #8090a6;
-  --white: #fdfbf6;
+  --white: #fcfdfe;
   --ff-display: Arial, sans-serif;
   --ff-body: Arial, sans-serif;
   --ease: cubic-bezier(.4,0,.2,1);
@@ -71,6 +71,10 @@ body { font-family:var(--ff-body); background:var(--white); color:var(--text); o
 img { display:block; max-width:100%; }
 a { text-decoration:none; }
 button { font-family:var(--ff-body); cursor:pointer; }
+.line-icon { width:1.6em; height:1.6em; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; vertical-align:middle; }
+.pi-icon .line-icon, .pc-icon .line-icon, .pf-icon .line-icon, .ec-icon .line-icon { width:1em; height:1em; }
+.ci-icon-box .line-icon { width:20px; height:20px; }
+.form-tab-nav-btn .line-icon { width:1.25em; height:1.25em; margin-right:.4em; }
 @view-transition { navigation:auto; }
 ::view-transition-old(root) { animation:home-page-fade-out .18s ease-out both; }
 ::view-transition-new(root) { animation:home-page-fade-in .42s ease-out both; }
@@ -107,7 +111,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .btn::after { content:''; position:absolute; inset:0; opacity:0; background:rgba(255,255,255,.12); transition:opacity .25s; }
 .btn:hover::after { opacity:1; }
 .btn-gold { background:var(--gold); color:var(--navy); }
-.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); box-shadow:0 8px 28px rgba(200,168,75,.35); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); box-shadow:0 8px 28px rgba(111,157,179,.35); }
 .btn-outline-gold { background:transparent; color:var(--navy); border:1.5px solid var(--gold); }
 .btn-outline-gold:hover { background:var(--gold); color:var(--navy); transform:translateY(-2px); }
 .btn-outline-white { background:transparent; color:var(--white); border:1.5px solid rgba(255,255,255,.45); }
@@ -158,7 +162,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 
 /* Social icons in nav */
 .nav-social { display:flex; align-items:center; gap:.6rem; }
-.nav-social a { display:flex; align-items:center; justify-content:center; width:32px; height:32px; border:1px solid rgba(200,168,75,.25); border-radius:50%; color:rgba(255,255,255,.5); transition:all .25s; }
+.nav-social a { display:flex; align-items:center; justify-content:center; width:32px; height:32px; border:1px solid rgba(111,157,179,.25); border-radius:50%; color:rgba(255,255,255,.5); transition:all .25s; }
 .nav-social a:hover { border-color:#fff; color:#fff; background:rgba(255,255,255,.08); }
 .nav-social a svg { width:14px; height:14px; fill:currentColor; }
 
@@ -181,7 +185,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .nav-mobile-panel a { color:rgba(255,255,255,.75); font-family:var(--ff-display); font-size:1.8rem; font-weight:500; letter-spacing:.05em; transition:color .25s; }
 .nav-mobile-panel a:hover { color:#fff; }
 .mobile-social { display:flex; gap:1rem; margin-top:.5rem; }
-.mobile-social a { display:flex; align-items:center; justify-content:center; width:42px; height:42px; border:1px solid rgba(200,168,75,.3); border-radius:50%; color:rgba(255,255,255,.6); }
+.mobile-social a { display:flex; align-items:center; justify-content:center; width:42px; height:42px; border:1px solid rgba(111,157,179,.3); border-radius:50%; color:rgba(255,255,255,.6); }
 .mobile-social a:hover { border-color:#fff; color:#fff; }
 .mobile-social a svg { width:18px; height:18px; fill:currentColor; }
 
@@ -211,13 +215,13 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
    HERO
 ═══════════════════════════════════════════════ */
 #home { min-height:calc(100vh - 93px); position:relative; display:flex; align-items:center; overflow:hidden; background:var(--ink); }
-.hero-bg { position:absolute; inset:0; background:url('Images/Background 186.jpg') center/cover no-repeat; opacity:1; filter:none; transform:none; }
+.hero-bg { position:absolute; inset:0; background:url('Images/Background 186 optimized.jpg') center/cover no-repeat; opacity:1; filter:none; transform:none; }
 .hero-bg::after { content:''; position:absolute; inset:0; background:rgba(8,12,20,.23); }
 .hero-overlay { position:absolute; inset:0; background:linear-gradient(to bottom,rgba(8,12,20,.43) 0%,rgba(8,12,20,.53) 48%,rgba(8,12,20,.89) 100%); }
 .hero-grain { position:absolute; inset:0; opacity:.04; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 .hero-deco { position:absolute; top:0; right:0; width:45%; height:100%; pointer-events:none; overflow:hidden; }
-.hero-deco::before { content:''; position:absolute; top:-10%; right:-5%; width:600px; height:600px; border:1px solid rgba(223,192,106,.16); border-radius:50%; transform:rotate(-20deg); }
-.hero-deco::after { content:''; position:absolute; top:10%; right:5%; width:380px; height:380px; border:1px solid rgba(223,192,106,.12); border-radius:50%; }
+.hero-deco::before { content:''; position:absolute; top:-10%; right:-5%; width:600px; height:600px; border:1px solid rgba(141,180,198,.16); border-radius:50%; transform:rotate(-20deg); }
+.hero-deco::after { content:''; position:absolute; top:10%; right:5%; width:380px; height:380px; border:1px solid rgba(141,180,198,.12); border-radius:50%; }
 .hero-deco-left { right:auto; left:0; }
 .hero-deco-left::before { right:auto; left:-300px; }
 .hero-deco-left::after { right:auto; left:-190px; }
@@ -238,8 +242,8 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .hero-actions .btn-outline-white:hover { background:rgba(255,255,255,.2); color:var(--white); }
 .hero-actions .btn:hover { transform:translateY(-2px); }
 .hero-right { display:none; }
-.hero-stat-card { background:rgba(255,255,255,.04); border:1px solid rgba(200,168,75,.15); padding:1.5rem 1.8rem; backdrop-filter:blur(8px); transition:background .3s, border-color .3s; }
-.hero-stat-card:hover { background:rgba(26,53,97,.4); border-color:rgba(200,168,75,.35); }
+.hero-stat-card { background:rgba(255,255,255,.04); border:1px solid rgba(111,157,179,.15); padding:1.5rem 1.8rem; backdrop-filter:blur(8px); transition:background .3s, border-color .3s; }
+.hero-stat-card:hover { background:rgba(26,53,97,.4); border-color:rgba(111,157,179,.35); }
 .hero-stat-card .num { font-family:var(--ff-display); font-size:2.4rem; font-weight:600; color:#fff; line-height:1; }
 .hero-stat-card .label { font-size:.75rem; color:rgba(255,255,255,.45); letter-spacing:.1em; margin-top:.3rem; }
 @media(max-width:600px){
@@ -272,7 +276,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .monthly-item:hover { transform:translateY(-4px); box-shadow:0 20px 40px rgba(0,0,0,.1); }
 .monthly-item h3 { font-family:var(--ff-display); font-size:.9rem; color:var(--navy); margin-bottom:1rem; }
 .monthly-item p, .monthly-item ul { color:var(--mid); font-size:.85rem; line-height:1.8; }
-.featured-announcement { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding:1.5rem 1.75rem; margin:0 auto 2rem; max-width:765px; background:var(--navy); border:1px solid rgba(200,168,75,.55); border-left:4px solid var(--gold); border-radius:12px; box-shadow:0 16px 36px rgba(0,0,0,.12); }
+.featured-announcement { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding:1.5rem 1.75rem; margin:0 auto 2rem; max-width:765px; background:var(--navy); border:1px solid rgba(111,157,179,.55); border-left:4px solid var(--gold); border-radius:12px; box-shadow:0 16px 36px rgba(0,0,0,.12); }
 .featured-announcement-copy { flex:1; }
 .featured-announcement-label { display:block; margin-bottom:.55rem; color:#fff; font-size:.65rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
 .featured-announcement h3 { color:var(--white); font-family:var(--ff-display); font-size:clamp(1.15rem,2.5vw,1.55rem); line-height:1.25; margin-bottom:.55rem; }
@@ -351,7 +355,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .programs-intro { font-size:.95rem; color:rgba(255,255,255,.45); max-width:620px; line-height:1.9; font-weight:300; margin-bottom:2.8rem; }
 .prog-tabs { display:flex; gap:0; flex-wrap:wrap; margin-bottom:2.5rem; }
 .prog-tab { padding:12px 28px; background:transparent; border:1px solid rgba(255,255,255,.1); color:rgba(255,255,255,.45); font-size:.7rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; transition:all .25s; cursor:pointer; }
-.prog-tab:hover { color:#fff; border-color:rgba(200,168,75,.3); }
+.prog-tab:hover { color:#fff; border-color:rgba(111,157,179,.3); }
 .prog-tab.active { background:var(--gold); color:var(--navy); border-color:var(--gold); }
 .prog-panel { display:none; }
 .prog-panel.active { display:block; }
@@ -359,23 +363,54 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .prog-card { background:rgba(8,12,20,.95); padding:2.4rem 2rem; transition:background .3s; }
 .prog-card:hover { background:var(--cobalt); }
 .prog-card .pc-icon { font-size:1.8rem; margin-bottom:1rem; }
+.prog-card .pc-icon, .perf-card .pf-icon, .event-card .ec-icon { color:#fff; }
 .prog-card h3 { font-family:var(--ff-display); font-size:1.2rem; color:#fff; margin-bottom:.7rem; }
 .prog-card p { font-size:.85rem; color:rgba(255,255,255,.45); line-height:1.8; margin-bottom:1rem; }
 .prog-card .pc-tags { display:flex; flex-wrap:wrap; gap:.35rem; }
-.pc-tag { font-size:.65rem; letter-spacing:.08em; border:1px solid rgba(200,168,75,.25); color:#fff; padding:3px 9px; }
-.exam-panel { max-width:900px; margin-top:2rem; border:1px solid rgba(200,168,75,.2); padding:2.5rem; }
+.pc-tag { font-size:.65rem; letter-spacing:.08em; border:1px solid rgba(111,157,179,.25); color:#fff; padding:3px 9px; }
+.exam-panel { max-width:900px; margin-top:2rem; border:1px solid rgba(111,157,179,.2); padding:2.5rem; }
 .exam-panel h3 { font-family:var(--ff-display); font-size:1.3rem; color:#fff; margin-bottom:1.2rem; }
+.exam-info-trigger { margin-top:1.3rem; padding:.75rem 1rem; border:1px solid #6f9db3; background:transparent; color:#fff; font:600 .72rem var(--ff-body); letter-spacing:.08em; cursor:pointer; }
+.exam-info-trigger:hover, .exam-info-trigger:focus-visible { background:#6f9db3; color:#102333; }
+.exam-info-dialog { width:min(760px,calc(100% - 2rem)); max-height:min(85vh,900px); margin:auto; padding:0; border:1px solid #b9cbd3; background:#fff; color:#23313b; box-shadow:0 24px 80px rgba(0,0,0,.32); }
+.exam-info-dialog::backdrop { background:rgba(8,12,20,.72); }
+.exam-info-content { padding:clamp(1.25rem,4vw,2.4rem); overflow-y:auto; max-height:min(85vh,900px); }
+.exam-info-dialog h2 { color:#172a3a; font-size:1.55rem; margin-bottom:.55rem; }
+.exam-info-dialog p { color:#435864; font-size:.92rem; line-height:1.7; margin:.6rem 0 1rem; }
+.exam-info-dialog h3 { color:#1d3443; font-size:1rem; margin:1.5rem 0 .6rem; }
+.exam-fee-table-wrap { overflow-x:auto; }
+.exam-fee-table { width:100%; min-width:440px; border-collapse:collapse; font-size:.84rem; }
+.exam-fee-table th, .exam-fee-table td { padding:.65rem .75rem; border:1px solid #d5e0e5; text-align:left; }
+.exam-fee-table th { background:#edf3f5; color:#1d3443; }
+.exam-fee-table td { color:#435864; }
+.exam-info-close { display:inline-flex; margin-top:1.25rem; padding:.7rem 1rem; border:0; background:#172a3a; color:#fff; font:600 .75rem var(--ff-body); cursor:pointer; }
 .exam-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:2rem; }
+.exam-upcoming { margin-top:2rem; padding:1.5rem; border:1px solid rgba(141,180,198,.28); background:rgba(111,157,179,.07); }
+.exam-upcoming-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; }
+.exam-upcoming-heading h4 { margin-top:.4rem; color:#fff; font-size:1rem; }
+.exam-upcoming-heading > p { max-width:300px; color:rgba(255,255,255,.72); font-size:.8rem; line-height:1.6; }
+.exam-upcoming-label { display:inline-block; padding:.25rem .55rem; border:1px solid rgba(183,209,220,.45); color:#d5e7ee; font-size:.62rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+.exam-upcoming-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+.exam-upcoming-groups h5 { margin-bottom:.55rem; color:#fff; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; }
+.exam-upcoming-groups ul { list-style:none; }
+.exam-upcoming-groups li { position:relative; padding-left:.9rem; color:rgba(255,255,255,.72); font-size:.82rem; line-height:1.65; }
+.exam-upcoming-groups li::before { position:absolute; left:0; color:var(--gold2); content:'•'; }
+@media(max-width:600px){
+  .exam-upcoming-heading { flex-direction:column; }
+  .exam-upcoming-groups { grid-template-columns:minmax(0,1fr); }
+}
 .exam-col h4 { font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:#fff; margin-bottom:.9rem; }
 .exam-col ul { list-style:none; }
 .exam-col li { font-size:.87rem; color:rgba(255,255,255,.55); line-height:2; padding-left:.9rem; position:relative; }
 .exam-col li::before { content:'•'; position:absolute; left:0; color:#fff; opacity:.7; }
-.exam-notice { margin-top:1.4rem; padding:1rem 1.4rem; background:rgba(200,168,75,.08); border-left:2px solid var(--gold); font-size:.83rem; color:rgba(255,255,255,.55); line-height:1.7; }
+.exam-notice { margin-top:1.4rem; padding:1rem 1.4rem; background:rgba(111,157,179,.08); border-left:2px solid var(--gold); font-size:.83rem; color:rgba(255,255,255,.55); line-height:1.7; }
 .exam-notice strong { color:rgba(255,255,255,.75); }
 .schedule-row { display:flex; gap:1.2rem; flex-wrap:wrap; margin-top:2.5rem; }
-.sched-item { flex:1; min-width:160px; background:rgba(26,53,97,.25); border:1px solid rgba(200,168,75,.15); padding:1.4rem 1.8rem; }
+.sched-item { flex:1; min-width:160px; background:rgba(26,53,97,.25); border:1px solid rgba(111,157,179,.15); padding:1.4rem 1.8rem; }
 .sched-item .sday { font-family:var(--ff-display); font-size:1.1rem; color:#fff; margin-bottom:.2rem; }
 .sched-item .stime { font-size:.87rem; color:rgba(255,255,255,.6); }
+.schedule-note { flex:2; min-width:240px; padding:1.4rem 1.8rem; background:rgba(26,53,97,.35); border:1px solid rgba(111,157,179,.25); display:flex; align-items:center; }
+.schedule-note p { color:rgba(255,255,255,.92); font-size:.9rem; line-height:1.75; }
 .perf-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5px; background:rgba(255,255,255,.03); }
 .perf-card { background:rgba(8,12,20,.95); padding:2.4rem 2rem; transition:background .3s; }
 .perf-card:hover { background:var(--cobalt); }
@@ -391,9 +426,13 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 ═══════════════════════════════════════════════ */
 #admissions { background:var(--cream); }
 .admissions-layout { display:grid; grid-template-columns:1.1fr 1fr; gap:5rem; align-items:start; }
+.admissions-fees { margin:0 auto 2rem; max-width:900px; padding:1.5rem; border:1px solid #b7cbd5; border-left:4px solid #3e7188; border-radius:4px; background:#e4edf1; box-shadow:0 6px 20px rgba(23,50,74,.07); }
+.admissions-fees h3 { color:#17324a; font-size:1.12rem; margin-bottom:.65rem; }
+.admissions-fees p { color:#314d5b; font-size:.9rem; line-height:1.75; margin:.4rem 0; }
+.admissions-fees strong { color:#17324a; }
 .adm-age-cards { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-bottom:2.5rem; }
 .age-card { padding:1.6rem; border:1px solid var(--mist); background:var(--white); transition:border-color .3s, box-shadow .3s; }
-.age-card:hover { border-color:var(--gold); box-shadow:0 6px 24px rgba(200,168,75,.12); }
+.age-card:hover { border-color:var(--gold); box-shadow:0 6px 24px rgba(111,157,179,.12); }
 .age-card .ac-range { font-family:var(--ff-display); font-size:1.5rem; color:var(--navy); font-weight:600; margin-bottom:.3rem; }
 .age-card .ac-label { font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--navy); font-weight:600; margin-bottom:.5rem; }
 .age-card p { font-size:.83rem; color:var(--mid); line-height:1.7; }
@@ -412,45 +451,56 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 /* ═══════════════════════════════════════════════
    UPCOMING EVENTS
 ═══════════════════════════════════════════════ */
-#upcoming-events { background:#fff; color:#111; padding-top:4.5rem; padding-bottom:4.5rem; }
-.upcoming-events-heading { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; margin-bottom:1.6rem; }
-.upcoming-events-heading h2 { margin:0; color:#111; font-family:var(--ff-display); font-size:clamp(1.7rem,3vw,2.2rem); }
-.event-view-tabs { display:flex; align-items:center; gap:.35rem; padding:4px; border:1px solid #d4d4d4; border-radius:999px; background:#f5f5f5; }
-.event-view-tab { padding:.55rem .9rem; border:0; border-radius:999px; background:transparent; color:#333; font:inherit; font-size:.74rem; font-weight:700; cursor:pointer; }
-.event-view-tab[aria-selected="true"] { background:var(--navy); color:#fff; }
-.event-view-tab:focus-visible { outline:2px solid var(--navy); outline-offset:2px; }
-.events-controls { display:flex; align-items:center; gap:.65rem; }
-.events-city-select { max-width:200px; border:0; border-radius:999px; padding:.7rem 2.2rem .7rem 1rem; background:#f0f0f0; color:#111; font:inherit; font-size:.78rem; }
-.events-carousel-button { width:36px; height:36px; display:flex; align-items:center; justify-content:center; border:1px solid #aaa; border-radius:50%; background:#fff; color:#111; font-size:1.1rem; cursor:pointer; }
-.events-carousel-button:hover:not(:disabled) { border-color:#111; background:#111; color:#fff; }
-.events-carousel-button:disabled { opacity:.35; cursor:not-allowed; }
-.browse-events-link { margin-left:.35rem; padding-left:1rem; border-left:1px solid #bbb; color:#111; font-size:.76rem; font-weight:700; white-space:nowrap; }
-.upcoming-events-track { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#aaa transparent; padding-bottom:.65rem; }
-.upcoming-event-card { flex:0 0 clamp(200px,18vw,240px); min-height:310px; display:flex; flex-direction:column; padding-right:1rem; border-right:1px solid #aaa; scroll-snap-align:start; }
-.upcoming-event-image { width:100%; height:142px; object-fit:cover; background:#e8e8e8; }
-.upcoming-event-date { margin:1rem 0 .65rem; color:#555; font-size:.62rem; letter-spacing:.04em; text-transform:uppercase; }
-.upcoming-event-title { margin-bottom:.35rem; color:#111; font-family:var(--ff-display); font-size:1.05rem; line-height:1.2; }
-.upcoming-event-description { color:#444; font-size:.72rem; line-height:1.45; }
-.upcoming-event-venue { margin-top:auto; padding-top:.8rem; border-top:1px solid #aaa; color:#555; font-size:.6rem; letter-spacing:.08em; line-height:1.45; text-transform:uppercase; }
-.upcoming-events-empty { width:100%; padding:3.5rem 1rem; border-top:1px solid #ccc; border-bottom:1px solid #ccc; color:#555; font-size:.92rem; text-align:center; }
+body.home-page #upcoming-events { position:relative; overflow:hidden; padding-top:5rem; padding-bottom:5rem; color:#edf3f6; background:radial-gradient(ellipse at 85% 0%,rgba(111,157,179,.18),transparent 36rem),linear-gradient(135deg,#101b28,#172a3a 58%,#101b28); }
+body.home-page #upcoming-events .container { position:relative; z-index:1; }
+.upcoming-events-heading { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:.45rem 1.5rem; margin-bottom:1.75rem; }
+.events-kicker { grid-column:1; color:#a6c9d8; font-size:.68rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; }
+.upcoming-events-heading h2 { grid-column:1; margin:0; color:#f4f7f9; font-family:var(--ff-display); font-size:clamp(2rem,4vw,3rem); font-weight:700; letter-spacing:-.035em; line-height:1.05; }
+.event-view-tabs { grid-column:2; grid-row:1 / span 2; display:flex; align-items:center; gap:.3rem; padding:4px; border:1px solid rgba(220,233,240,.2); border-radius:999px; background:rgba(255,255,255,.06); }
+.event-view-tab { padding:.65rem 1rem; border:0; border-radius:999px; background:transparent; color:#c2d0d8; font:inherit; font-size:.75rem; font-weight:700; cursor:pointer; transition:background .2s,color .2s; }
+.event-view-tab[aria-selected="true"] { background:#a6c9d8; color:#142330; }
+.event-view-tab:hover:not([aria-selected="true"]) { color:#fff; }
+.event-view-tab:focus-visible, .events-city-select:focus-visible, .events-carousel-button:focus-visible, .browse-events-link:focus-visible { outline:2px solid #c0dbe5; outline-offset:3px; }
+.events-controls { grid-column:1 / -1; display:flex; align-items:center; gap:.65rem; margin-top:.8rem; }
+.events-city-select { max-width:220px; min-height:42px; border:1px solid rgba(220,233,240,.2); border-radius:999px; padding:.65rem 2.2rem .65rem 1rem; background:#202f3b; color:#f0f5f7; font:inherit; font-size:.78rem; }
+.events-city-select option { background:#202f3b; color:#f0f5f7; }
+.events-carousel-button { width:42px; height:42px; display:flex; align-items:center; justify-content:center; border:1px solid rgba(220,233,240,.28); border-radius:50%; background:rgba(255,255,255,.06); color:#f0f5f7; font-size:1.25rem; cursor:pointer; transition:background .2s,border-color .2s,color .2s; }
+.events-carousel-button:hover:not(:disabled) { border-color:#a6c9d8; background:#a6c9d8; color:#142330; }
+.events-carousel-button:disabled { opacity:.38; cursor:not-allowed; }
+.browse-events-link { margin-left:auto; padding:.7rem 0 .7rem 1rem; border-left:1px solid rgba(220,233,240,.24); color:#d5e5ec; font-size:.78rem; font-weight:700; white-space:nowrap; }
+.browse-events-link:hover { color:#fff; }
+.upcoming-events-track { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#718796 transparent; padding:0 0 .8rem; }
+body.home-page #upcoming-events .upcoming-event-card { flex:0 0 min(100%,960px); min-height:330px; display:grid; grid-template-areas:"image date" "image title" "image description" "image venue"; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows:auto auto 1fr auto; overflow:hidden; border:1px solid rgba(220,233,240,.16); border-radius:18px; background:linear-gradient(135deg,#233746,#1b2b38); box-shadow:0 24px 60px rgba(0,0,0,.2); color:#edf3f6; scroll-snap-align:start; }
+.upcoming-event-image { grid-area:image; width:100%; height:100%; min-height:330px; object-fit:cover; background:#263744; }
+.upcoming-event-date { grid-area:date; align-self:end; margin:2rem 2rem .9rem; color:#b8d5e1; font-size:.7rem; font-weight:700; letter-spacing:.12em; line-height:1.5; text-transform:uppercase; }
+.upcoming-event-title { grid-area:title; margin:0 2rem .75rem; color:#f6f8fa; font-family:var(--ff-display); font-size:clamp(1.35rem,2.5vw,2rem); line-height:1.16; }
+.upcoming-event-description { grid-area:description; margin:0 2rem .75rem; color:#c6d2d9; font-size:.9rem; line-height:1.6; }
+.upcoming-event-venue { grid-area:venue; align-self:end; margin:0 2rem 2rem; padding-top:1rem; border-top:1px solid rgba(220,233,240,.2); color:#d5e1e7; font-size:.72rem; font-weight:600; letter-spacing:.1em; line-height:1.5; text-transform:uppercase; }
+.upcoming-events-empty { width:100%; padding:2.5rem 1.5rem; border:1px solid rgba(220,233,240,.16); border-radius:16px; background:rgba(255,255,255,.04); color:#d0dce2; font-size:.95rem; line-height:1.6; text-align:center; }
 .past-events-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.25rem; }
 .events-controls[hidden], .upcoming-events-track[hidden], .past-events-grid[hidden] { display:none; }
-.past-event-card { min-width:0; display:flex; flex-direction:column; border-bottom:1px solid #aaa; padding-bottom:.9rem; }
-.past-event-image { width:100%; aspect-ratio:16 / 10; object-fit:cover; background:#e8e8e8; }
-.past-event-date { margin:.8rem 0 .35rem; color:#555; font-size:.62rem; letter-spacing:.06em; text-transform:uppercase; }
-.past-event-title { color:#111; font-family:var(--ff-display); font-size:1rem; line-height:1.3; }
-.past-events-empty { grid-column:1 / -1; padding:2rem 0; border-top:1px solid #ccc; border-bottom:1px solid #ccc; color:#555; font-size:.92rem; text-align:center; }
+body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; flex-direction:column; overflow:hidden; border:1px solid rgba(220,233,240,.15); border-radius:14px; background:#1b2b38; box-shadow:0 12px 30px rgba(0,0,0,.16); color:#edf3f6; }
+.past-event-image { width:100%; aspect-ratio:16 / 10; object-fit:cover; background:#263744; }
+.past-event-date { margin:.9rem 1rem .4rem; color:#b8d5e1; font-size:.65rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+.past-event-title { margin:0 1rem 1rem; color:#f3f6f8; font-family:var(--ff-display); font-size:1rem; line-height:1.35; }
+.past-events-empty { grid-column:1 / -1; padding:2rem 1.5rem; border:1px solid rgba(220,233,240,.16); border-radius:14px; background:rgba(255,255,255,.04); color:#d0dce2; font-size:.92rem; text-align:center; }
 @media(max-width:650px){
-  #upcoming-events { padding-top:3.5rem; padding-bottom:3.5rem; }
-  .upcoming-events-heading { align-items:flex-start; flex-direction:column; gap:1rem; }
+  body.home-page #upcoming-events { padding-top:3.75rem; padding-bottom:3.75rem; }
+  .upcoming-events-heading { grid-template-columns:minmax(0,1fr); align-items:start; gap:.55rem; }
+  .event-view-tabs { grid-column:1; grid-row:auto; margin-top:.65rem; justify-self:start; }
   .event-view-tabs { max-width:100%; }
-  .events-controls { width:100%; flex-wrap:wrap; }
-  .events-city-select { flex:1; min-width:155px; }
-  .browse-events-link { margin-left:0; }
-  .upcoming-event-card { flex-basis:75vw; max-width:280px; }
+  .events-controls { width:100%; flex-wrap:wrap; gap:.55rem; }
+  .events-city-select { flex:1 1 100%; max-width:none; }
+  .browse-events-link { flex:1 0 100%; margin:0; padding:.75rem 0 0; border-left:0; border-top:1px solid rgba(220,233,240,.2); }
+  body.home-page #upcoming-events .upcoming-event-card { flex-basis:100%; grid-template-areas:"image" "date" "title" "description" "venue"; grid-template-columns:minmax(0,1fr); grid-template-rows:auto; }
+  .upcoming-event-image { height:220px; min-height:0; }
+  .upcoming-event-date { margin:1.25rem 1.25rem .7rem; }
+  .upcoming-event-title { margin:0 1.25rem .65rem; font-size:1.45rem; }
+  .upcoming-event-description { margin:0 1.25rem .65rem; }
+  .upcoming-event-venue { margin:0 1.25rem 1.25rem; }
   .past-events-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 }
-@media(max-width:380px){ .past-events-grid { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:420px){ .past-events-grid { grid-template-columns:minmax(0,1fr); } }
 
 /* ═══════════════════════════════════════════════
    EVENTS & PERFORMANCES
@@ -470,7 +520,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .event-card ul li:last-child { border:none; }
 @media(max-width:380px){ .events-grid { grid-template-columns:minmax(0,1fr); } }
 .event-card ul li::before { content:'◆'; position:absolute; left:0; color:#fff; font-size:.45rem; top:.6em; }
-.booking-strip { background:rgba(200,168,75,.08); border:1px solid rgba(200,168,75,.2); padding:2.5rem; display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
+.booking-strip { background:rgba(111,157,179,.08); border:1px solid rgba(111,157,179,.2); padding:2.5rem; display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
 .booking-strip p { font-family:var(--ff-display); font-size:1.2rem; font-style:italic; color:rgba(255,255,255,.7); max-width:540px; line-height:1.6; }
 .booking-strip .bs-actions { display:flex; gap:.8rem; flex-wrap:wrap; }
 #booking .btn-outline-gold, .booking-strip .btn-outline-gold { color:#fff; }
@@ -521,7 +571,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 #gallery { background:var(--white); }
 
 /* ═══════════════════════════════════════════════
-   LSM OPEN ORCHESTRA
+  LSM OPEN ORCHESTRA
 ═══════════════════════════════════════════════ */
 #open-orchestra { background:var(--off); }
 .open-orchestra-intro { display:grid; grid-template-columns:1.1fr .9fr; gap:3rem; align-items:center; margin-bottom:4rem; }
@@ -641,7 +691,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .fg input:focus, .fg select:focus, .fg textarea:focus { border-color:var(--gold); background:rgba(255,255,255,.08); }
 .fg input::placeholder, .fg textarea::placeholder { color:rgba(255,255,255,.25); }
 .fg select { color:rgba(255,255,255,.6); cursor:pointer; -webkit-appearance:none; appearance:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c8a84b' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236f9db3' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat:no-repeat; background-position:right 1rem center; padding-right:2.5rem; }
 .fg select option { background:var(--navy); color:var(--white); }
 .fg textarea { resize:vertical; min-height:110px; }
@@ -685,10 +735,10 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 /* ═══════════════════════════════════════════════
    FOOTER
 ═══════════════════════════════════════════════ */
-.footer-intro-band { background:#f3e9d9; padding:34px 5%; color:var(--navy); }
+.footer-intro-band { background:#eaf1f4; padding:34px 5%; color:var(--navy); }
 .footer-intro-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(160px,230px) minmax(0,1fr) minmax(210px,.8fr); align-items:center; gap:2rem; }
 .footer-logo-panel { min-height:148px; display:flex; align-items:center; justify-content:center; padding:1rem; }
-.footer-logo-panel img { width:140px; height:140px; object-fit:contain; }
+.footer-logo-panel img { width:140px; height:140px; object-fit:contain; filter:brightness(0) invert(1); }
 .footer-intro-copy { max-width:590px; }
 .footer-intro-copy h2 { margin-bottom:.55rem; color:var(--navy); font-family:var(--ff-display); font-size:clamp(1.2rem,2vw,1.65rem); }
 .footer-intro-copy p { color:#3e4855; font-size:.9rem; line-height:1.75; }
@@ -751,7 +801,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 /* ═══════════════════════════════════════════════
    STICKY MOBILE CTA
 ═══════════════════════════════════════════════ */
-.sticky-cta { display:none; position:fixed; bottom:0; left:0; right:0; z-index:198; background:var(--navy); border-top:1px solid rgba(200,168,75,.2); padding:7px 5% max(7px, env(safe-area-inset-bottom)); gap:.6rem; align-items:center; justify-content:center; }
+.sticky-cta { display:none; position:fixed; bottom:0; left:0; right:0; z-index:198; background:var(--navy); border-top:1px solid rgba(111,157,179,.2); padding:7px 5% max(7px, env(safe-area-inset-bottom)); gap:.6rem; align-items:center; justify-content:center; }
 @media(max-width:600px){
   .sticky-cta { display:flex; }
   .sticky-cta .btn { flex:1; max-width:170px; min-height:36px; justify-content:center; padding:8px 12px; border:1px solid #fff; border-radius:999px; font-size:.6rem; letter-spacing:.08em; }
@@ -773,18 +823,476 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 /* ═══════════════════════════════════════════════
    MISC
 ═══════════════════════════════════════════════ */
-.sep-gold { width:100%; height:1px; background:linear-gradient(to right,transparent,rgba(200,168,75,.3),transparent); }
-.quote-block { border-left:3px solid var(--gold); padding:1.2rem 1.8rem; font-family:var(--ff-display); font-style:italic; font-size:1.1rem; color:rgba(255,255,255,.6); line-height:1.7; margin:2rem 0; background:rgba(200,168,75,.04); }
+.sep-gold { width:100%; height:1px; background:linear-gradient(to right,transparent,rgba(111,157,179,.3),transparent); }
+.quote-block { border-left:3px solid var(--gold); padding:1.2rem 1.8rem; font-family:var(--ff-display); font-style:italic; font-size:1.1rem; color:rgba(255,255,255,.6); line-height:1.7; margin:2rem 0; background:rgba(111,157,179,.04); }
+
+body.home-page {
+  --ff-display: Arial, sans-serif;
+  --ff-body: Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  body.home-page #programs,
+  body.home-page #events,
+  body.home-page #approach,
+  body.home-page #booking {
+    color: #23313b;
+    background: #fff;
+  }
+
+  body.home-page #programs .section-title,
+  body.home-page #events .section-title,
+  body.home-page #approach .section-title,
+  body.home-page #booking .section-title {
+    color: #172a3a;
+  }
+
+  body.home-page #programs .tag-label,
+  body.home-page #events .tag-label,
+  body.home-page #approach .tag-label,
+  body.home-page #booking .tag-label {
+    color: #36586b;
+  }
+
+  body.home-page #programs .gold-rule,
+  body.home-page #events .gold-rule,
+  body.home-page #approach .gold-rule,
+  body.home-page #booking .gold-rule {
+    background: #6f9db3;
+  }
+
+  body.home-page .programs-intro,
+  body.home-page .events-intro {
+    color: #4b5e69;
+  }
+
+  body.home-page .prog-tab {
+    border-color: #c4d2da;
+    color: #435864;
+  }
+
+  body.home-page .prog-tab:hover {
+    border-color: #6f9db3;
+    color: #172a3a;
+  }
+
+  body.home-page .prog-tab.active {
+    border-color: #6f9db3;
+    background: #fff;
+    color: #172a3a;
+  }
+
+  body.home-page .prog-grid,
+  body.home-page .perf-grid,
+  body.home-page .events-grid,
+  body.home-page .approach-grid {
+    background: #fff;
+  }
+
+  body.home-page .prog-card,
+  body.home-page .perf-card,
+  body.home-page .event-card,
+  body.home-page .approach-item {
+    background: #fff;
+  }
+
+  body.home-page .prog-card:hover,
+  body.home-page .perf-card:hover,
+  body.home-page .event-card:hover,
+  body.home-page .approach-item:hover {
+    background: #fff;
+  }
+
+  body.home-page .prog-card .pc-icon,
+  body.home-page .perf-card .pf-icon,
+  body.home-page .event-card .ec-icon {
+    color: #3e7188;
+  }
+
+  body.home-page .prog-card h3,
+  body.home-page .perf-card h3,
+  body.home-page .event-card h3,
+  body.home-page .approach-item h4,
+  body.home-page .exam-panel h3,
+  body.home-page .exam-upcoming-heading h4,
+  body.home-page .exam-upcoming-groups h5,
+  body.home-page .exam-col h4,
+  body.home-page .sched-item .sday {
+    color: #1d3443;
+  }
+
+  body.home-page .prog-card p,
+  body.home-page .perf-card p,
+  body.home-page .perf-card ul li,
+  body.home-page .event-card p,
+  body.home-page .event-card ul li,
+  body.home-page .approach-item p,
+  body.home-page .exam-col li,
+  body.home-page .exam-upcoming-heading > p,
+  body.home-page .exam-upcoming-groups li,
+  body.home-page .exam-notice,
+  body.home-page .sched-item .stime {
+    color: #52646f;
+  }
+
+  body.home-page .pc-tag {
+    border-color: #b7cbd5;
+    color: #38586a;
+  }
+
+  body.home-page .exam-panel {
+    border-color: #c9d8df;
+    background: #fff;
+  }
+
+  body.home-page .exam-upcoming,
+  body.home-page .exam-notice {
+    border-color: #b9d0dc;
+    background: #fff;
+  }
+
+  body.home-page .exam-upcoming-label {
+    border-color: #9ebdcb;
+    color: #31596d;
+  }
+
+  body.home-page .exam-upcoming-groups li::before,
+  body.home-page .exam-col li::before,
+  body.home-page .event-card ul li::before {
+    color: #527f95;
+    opacity: 1;
+  }
+
+  body.home-page .exam-col li,
+  body.home-page .exam-upcoming-groups li,
+  body.home-page .exam-notice strong {
+    color: #435864;
+  }
+
+  body.home-page .sched-item {
+    border-color: #c9d8df;
+    background: #fff;
+  }
+
+  body.home-page .event-card ul li {
+    border-color: #dce5e9;
+  }
+
+  body.home-page .booking-strip {
+    border-color: #c5d6de;
+    background: #fff;
+  }
+
+  body.home-page .booking-strip p {
+    color: #405663;
+  }
+
+  body.home-page #booking {
+    background: #fff;
+  }
+
+  body.home-page #booking .section-header .section-intro,
+  body.home-page .booking-form-panel p,
+  body.home-page .booking-contact-panel a,
+  body.home-page .booking-contact-panel span,
+  body.home-page .booking-contact-panel .contact-note-box p {
+    color: #4b5e69 !important;
+  }
+
+  body.home-page .booking-contact-panel h3,
+  body.home-page .booking-contact-panel strong {
+    color: #1d3443;
+  }
+
+  body.home-page .booking-contact-panel .ci-icon-box {
+    border-color: #c8d8df;
+    background: #fff;
+    color: #3e7188;
+  }
+
+  body.home-page .booking-contact-panel .contact-actions a {
+    border-color: #9eb7c3;
+    color: #31596d;
+  }
+
+  body.home-page .booking-contact-panel .contact-actions a:hover {
+    border-color: #527f95;
+    background: #fff;
+    color: #1d3443;
+  }
+
+  body.home-page .booking-contact-panel .contact-note-box {
+    border-color: #d3e0e5;
+    background: #fff;
+  }
+
+  body.home-page .form-tab-nav {
+    border-color: #c8d8df;
+    background: #fff;
+  }
+
+  body.home-page .form-tab-nav-btn {
+    color: #435864;
+  }
+
+  body.home-page .form-tab-nav-btn:hover {
+    color: #172a3a;
+  }
+
+  body.home-page .form-tab-nav-btn.active {
+    background: #fff;
+    color: #172a3a;
+  }
+
+  body.home-page .fg label,
+  body.home-page .fg-checkbox label,
+  body.home-page .checkbox-group > p {
+    color: #52646f;
+  }
+
+  body.home-page .fg input,
+  body.home-page .fg select,
+  body.home-page .fg textarea {
+    border-color: #c5d4dc;
+    background: #fff;
+    color: #23313b;
+  }
+
+  body.home-page .fg input:focus,
+  body.home-page .fg select:focus,
+  body.home-page .fg textarea:focus {
+    border-color: #6f9db3;
+    background: #fff;
+  }
+
+  body.home-page .fg input::placeholder,
+  body.home-page .fg textarea::placeholder {
+    color: #71818a;
+  }
+
+  body.home-page .fg select {
+    color: #435864;
+  }
+
+  body.home-page .fg select option {
+    background: #fff;
+    color: #23313b;
+  }
+
+  body.home-page .checkbox-group {
+    border-color: #d3e0e5;
+    background: #fff;
+  }
+
+  body.home-page .btn-form-submit {
+    color: #102331;
+  }
+
+  body.home-page #upcoming-events {
+    color: #23313b;
+    background: #fff;
+  }
+
+  body.home-page #upcoming-events .upcoming-events-heading h2 {
+    color: #172a3a;
+  }
+
+  body.home-page #upcoming-events .events-kicker {
+    color: #527f95;
+  }
+
+  body.home-page #upcoming-events .event-view-tabs {
+    border-color: #c7d7df;
+    background: #fff;
+  }
+
+  body.home-page #upcoming-events .event-view-tab {
+    color: #435864;
+  }
+
+  body.home-page #upcoming-events .event-view-tab[aria-selected="true"] {
+    background: #fff;
+    color: #172a3a;
+  }
+
+  body.home-page #upcoming-events .events-city-select,
+  body.home-page #upcoming-events .events-city-select option {
+    border-color: #c5d4dc;
+    background-color: #fff;
+    color: #23313b;
+  }
+
+  body.home-page #upcoming-events .events-carousel-button {
+    border-color: #b5c9d3;
+    background: #fff;
+    color: #31596d;
+  }
+
+  body.home-page #upcoming-events .events-carousel-button:hover:not(:disabled) {
+    border-color: #6f9db3;
+    background: #fff;
+    color: #172a3a;
+  }
+
+  body.home-page #upcoming-events .browse-events-link {
+    border-color: #c4d3da;
+    color: #31596d;
+  }
+
+  body.home-page #upcoming-events .browse-events-link:hover {
+    color: #172a3a;
+  }
+
+  body.home-page #upcoming-events .upcoming-event-card,
+  body.home-page #upcoming-events .past-event-card {
+    border-color: #d1dfe5;
+    background: #fff;
+    box-shadow: 0 18px 44px rgba(32, 63, 79, .12);
+  }
+
+  body.home-page #upcoming-events .upcoming-event-date,
+  body.home-page #upcoming-events .past-event-date {
+    color: #527f95;
+  }
+
+  body.home-page #upcoming-events .upcoming-event-title,
+  body.home-page #upcoming-events .past-event-title {
+    color: #1d3443;
+  }
+
+  body.home-page #upcoming-events .upcoming-event-description,
+  body.home-page #upcoming-events .upcoming-event-venue,
+  body.home-page #upcoming-events .upcoming-events-empty,
+  body.home-page #upcoming-events .past-events-empty {
+    border-color: #d1dfe5;
+    color: #52646f;
+  }
+
+  body.home-page #upcoming-events .upcoming-events-empty,
+  body.home-page #upcoming-events .past-events-empty {
+    background: #fff;
+  }
+
+  body.home-page > section[id]:not(#home) {
+    background: #fff !important;
+  }
+
+  body.home-page #topbar,
+  body.home-page .desktop-nav {
+    background: #fff;
+  }
+
+  body.home-page #topbar {
+    border-bottom: 1px solid #d5e0e5;
+    box-shadow: 0 3px 18px rgba(32, 63, 79, .1);
+  }
+
+  body.home-page #topbar .nav-social a,
+  body.home-page #topbar .top-link,
+  body.home-page #topbar .portal-links,
+  body.home-page #topbar .portal-links a {
+    color: #31596d;
+  }
+
+  body.home-page #topbar .nav-social a,
+  body.home-page #topbar .top-link {
+    border-color: #9eb7c3;
+  }
+
+  body.home-page #topbar .nav-social a:hover,
+  body.home-page #topbar .top-link:hover {
+    background: #edf3f5;
+    border-color: #527f95;
+    color: #172a3a;
+  }
+
+  body.home-page .desktop-nav .nav-menu a {
+    color: #31596d;
+  }
+
+  body.home-page .desktop-nav .nav-menu a:hover,
+  body.home-page .desktop-nav .nav-menu a[aria-current="page"] {
+    color: #172a3a;
+  }
+
+  body.home-page .hamburger span {
+    background: #31596d;
+  }
+
+  body.home-page .schedule-note {
+    border-color: #c6d7df;
+    background: #edf3f5;
+  }
+
+  body.home-page .schedule-note p {
+    color: #314d5b;
+  }
+
+  body.home-page .prog-card:hover,
+  body.home-page .perf-card:hover,
+  body.home-page .event-card:hover,
+  body.home-page .approach-item:hover {
+    background: #172a3a;
+  }
+
+  body.home-page .prog-card:hover .pc-icon,
+  body.home-page .perf-card:hover .pf-icon,
+  body.home-page .event-card:hover .ec-icon,
+  body.home-page .prog-card:hover h3,
+  body.home-page .perf-card:hover h3,
+  body.home-page .event-card:hover h3,
+  body.home-page .approach-item:hover h4,
+  body.home-page .prog-card:hover p,
+  body.home-page .perf-card:hover p,
+  body.home-page .perf-card:hover ul li,
+  body.home-page .event-card:hover p,
+  body.home-page .event-card:hover ul li,
+  body.home-page .approach-item:hover p {
+    color: #fff;
+  }
+
+  body.home-page .prog-card:hover .pc-tag {
+    border-color: rgba(255,255,255,.45);
+    color: #fff;
+  }
+}
 </style>
+<link rel="stylesheet" href="site-editorial.css">
 </head>
-<body>
+<body class="home-page">
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="m13 11 7-7m-3 0h3v3"/></symbol>
+  <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="icon-columns" viewBox="0 0 24 24"><path d="M4 20h16M5 7h14M4 5l8-3 8 3M6 7v11m4-11v11m4-11v11m4-11v11M4 20v-2h16v2"/></symbol>
+  <symbol id="icon-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8 14-1 8 5-3 5 3-1-8M12 6v6m-3-3h6"/></symbol>
+  <symbol id="icon-metronome" viewBox="0 0 24 24"><path d="m8 21 3-17h2l3 17H8Zm2-4h5m-2-2 2-8"/></symbol>
+  <symbol id="icon-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.5-3.3 1.8 1.8 0 0 1 1.4-3h1.4A3.5 3.5 0 0 0 21 11.2C20.3 6.6 16.4 3 12 3Z"/><circle cx="7.5" cy="11" r=".8"/><circle cx="10" cy="7.5" r=".8"/><circle cx="15" cy="8" r=".8"/></symbol>
+  <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+  <symbol id="icon-note" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/></symbol>
+  <symbol id="icon-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8"/></symbol>
+  <symbol id="icon-book" viewBox="0 0 24 24"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v17H5.5A2.5 2.5 0 0 0 3 22V5.5Zm18 0A2.5 2.5 0 0 0 18.5 3H12v17h6.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/></symbol>
+  <symbol id="icon-ensemble" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/></symbol>
+  <symbol id="icon-ticket" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 0 0 4v2a2 2 0 0 0 0 4h18a2 2 0 0 0 0-4v-2a2 2 0 0 0 0-4H3Z"/><path d="M13 7v2m0 3v2m0 3v2"/></symbol>
+  <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 4h2m4 0h2m-8 4h2"/></symbol>
+  <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></symbol>
+  <symbol id="icon-violin" viewBox="0 0 24 24"><path d="M10 3c-1 2 1 3 0 5s-3 1-4 3 1 3 0 5 0 4 2 5 4 0 5-2 0-3 2-4 4 0 5-2 0-4-2-5-3 0-4-2-2-4-4-3Zm1 5 6 6M3 4l17 17"/></symbol>
+  <symbol id="icon-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m-13 6h18m-11-2v4h4v-4"/></symbol>
+  <symbol id="icon-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2H3Zm13-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1h-3"/></symbol>
+  <symbol id="icon-donation" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10m-3-7h4a2 2 0 1 1 0 4H9"/></symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a16 16 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="icon-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></symbol>
+  <symbol id="icon-graduate" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6m4-2v7"/></symbol>
+  <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.6c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.2Z"/></symbol>
+</svg>
 
 <!-- ═══════ TOPBAR ═══════ -->
 <header id="topbar">
   <div class="top-row">
     <div class="nav-brand-group">
       <a class="nav-brand" href="#home" aria-label="Lilongwe School of Music home">
-        <img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music">
+        <picture><source media="(prefers-color-scheme: light)" srcset="Images/Logos/LSM Logos/LSM Logo blue.png"><img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music"></picture>
       </a>
     </div>
     <div class="top-actions">
@@ -800,7 +1308,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         </a>
       </div>
       <a class="top-link top-apply" href="#admissions">Apply Now</a>
-      <a class="top-link top-tickets" href="#upcoming-events"><span aria-hidden="true">🎟</span> Book Tickets</a>
+      <a class="top-link top-tickets" href="#upcoming-events">Book Tickets</a>
       <div class="portal-links">
         <a href="portal.html">Student Login</a>
         <span aria-hidden="true">/</span>
@@ -835,7 +1343,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
   <a href="#programs" onclick="closeMobileNav()">Curriculum</a>
   <a href="#admissions" onclick="closeMobileNav()">Admissions</a>
   <a href="#upcoming-events" onclick="closeMobileNav()">Events</a>
-  <a href="#gallery" onclick="closeMobileNav()">LSM Orchestra</a>
+  <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
   <a href="#open-orchestra" onclick="closeMobileNav()">LSM Open Orchestra</a>
   <a href="#partnership-donation" onclick="closeMobileNav()">Support LSM</a>
   <a href="#booking" onclick="closeMobileNav()">Book / Contact</a>
@@ -933,7 +1441,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <div class="monthly-video">
         <div class="video-window" id="lsm-video-window">
           <button id="lsm-video-preview" class="youtube-preview" type="button" aria-label="Play Lilongwe School of Music video">
-            <img src="https://img.youtube.com/vi/p015FfT_zjs/maxresdefault.jpg" alt="">
+            <img src="https://img.youtube.com/vi/p015FfT_zjs/maxresdefault.jpg" alt="" loading="lazy" decoding="async">
             <span class="youtube-preview-play" aria-hidden="true">▶</span>
             <span class="youtube-preview-copy">
               <span class="youtube-preview-eyebrow">Lilongwe School of Music</span>
@@ -988,7 +1496,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         <div class="gold-rule"></div>
         <p class="about-lead">"Where discipline meets artistry and talent is developed into excellence."</p>
         <p class="about-body">Lilongwe School of Music (LSM) is Malawi's leading conservatory-level institution, committed to the highest standards of musical training and artistic excellence. Guided by internationally recognized frameworks, the school provides structured instruction across instrumental performance, vocal studies, music theory, and ensemble training.</p>
-        <p class="about-body">LSM serves both as an academic institution and a performance hub preparing students for graded examinations while offering professional music services for a diverse range of events. Whether you are beginning your musical journey or an advanced performer seeking diploma-level qualifications, LSM offers a structured pathway to excellence.</p>
+        <p class="about-body">LSM serves both as an academic institution and a performance hub, preparing students for graded examinations while offering professional music services for a diverse range of events. Advanced teaching certificates and diploma qualifications are planned for the future and are not currently offered.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
           <a href="#admissions" class="btn btn-gold">Apply Now</a>
           <a href="#booking" class="btn btn-outline-gold">Contact Us</a>
@@ -996,24 +1504,24 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       </div>
       <div class="mv-stack reveal">
         <div class="mv-item">
-          <h4>🎯 Our Mission</h4>
+          <h4><svg class="line-icon" aria-hidden="true"><use href="#icon-target"></use></svg> Our Mission</h4>
           <p>To deliver high-quality, structured music education that develops skilled and disciplined musicians while fostering creativity and excellence. We strive to give a voice to the voiceless placing instruments in the hands of aspiring individuals and nurturing their talent through instrumental training, choir, and opera studies.</p>
         </div>
         <div class="mv-item">
-          <h4>✨ Our Vision</h4>
+          <h4><svg class="line-icon" aria-hidden="true"><use href="#icon-eye"></use></svg> Our Vision</h4>
           <p>To be the leading centre of music education and performance in Malawi and beyond recognized for producing well-rounded musicians and delivering outstanding musical experiences.</p>
         </div>
         <div class="mv-item">
-          <h4>🏛️ Our Conservatory Identity</h4>
+          <h4><svg class="line-icon" aria-hidden="true"><use href="#icon-columns"></use></svg> Our Conservatory Identity</h4>
           <p>LSM is modelled on conservatory best practice rigorous curriculum, ensemble training, performance development pathways, and internationally benchmarked examinations through Trinity College London, ABRSM, and the London College of Music.</p>
         </div>
       </div>
     </div>
     <div class="pillars reveal">
-      <div class="pillar-item"><div class="pi-icon">🏆</div><div class="pi-title">Excellence</div><div class="pi-text">Highest standards in every lesson and performance</div></div>
-      <div class="pillar-item"><div class="pi-icon">⚡</div><div class="pi-title">Discipline</div><div class="pi-text">Consistency and commitment in practice and performance</div></div>
-      <div class="pillar-item"><div class="pi-icon">🎨</div><div class="pi-title">Creativity</div><div class="pi-text">Artistic expression and musical interpretation</div></div>
-      <div class="pillar-item"><div class="pi-icon">🌍</div><div class="pi-title">Inclusivity</div><div class="pi-text">Talent developed from all backgrounds</div></div>
+      <div class="pillar-item"><div class="pi-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-award"></use></svg></div><div class="pi-title">Excellence</div><div class="pi-text">Highest standards in every lesson and performance</div></div>
+      <div class="pillar-item"><div class="pi-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-metronome"></use></svg></div><div class="pi-title">Discipline</div><div class="pi-text">Consistency and commitment in practice and performance</div></div>
+      <div class="pillar-item"><div class="pi-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-palette"></use></svg></div><div class="pi-title">Creativity</div><div class="pi-text">Artistic expression and musical interpretation</div></div>
+      <div class="pillar-item"><div class="pi-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-globe"></use></svg></div><div class="pi-title">Inclusivity</div><div class="pi-text">Talent developed from all backgrounds</div></div>
     </div>
   </div>
 </section>
@@ -1034,7 +1542,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     <div class="prog-panel active" id="prog-edu">
       <div class="prog-grid reveal">
         <div class="prog-card">
-          <div class="pc-icon">🎻</div>
+          <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-violin"></use></svg></div>
           <h3>Instrumental Performance</h3>
           <p>Conservatory-level training in orchestral instruments for all levels, guided by internationally recognized performance development frameworks.</p>
           <div class="pc-tags">
@@ -1045,7 +1553,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </div>
         </div>
         <div class="prog-card">
-          <div class="pc-icon">🎤</div>
+          <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-mic"></use></svg></div>
           <h3>Vocal Studies</h3>
           <p>Comprehensive vocal training spanning classical and contemporary disciplines, from solo performance to choral, ensemble, and operatic studies.</p>
           <div class="pc-tags">
@@ -1056,7 +1564,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </div>
         </div>
         <div class="prog-card">
-          <div class="pc-icon">📖</div>
+          <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-book"></use></svg></div>
           <h3>Music Theory</h3>
           <p>Structured theory curriculum from beginner to advanced, building the intellectual and aural foundations every serious musician requires.</p>
           <div class="pc-tags">
@@ -1066,7 +1574,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </div>
         </div>
         <div class="prog-card">
-          <div class="pc-icon">🎼</div>
+          <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-ensemble"></use></svg></div>
           <h3>Ensemble Training</h3>
           <p>Students participate in orchestral and chamber ensemble settings from early in their training, developing collaborative musicianship and performance skills.</p>
           <div class="pc-tags">
@@ -1078,7 +1586,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       </div>
       <div class="exam-panel reveal">
         <h3>International Examination Preparation</h3>
-        <p style="font-size:.87rem;color:rgba(255,255,255,.5);line-height:1.8;margin-bottom:1.5rem;">LSM prepares candidates for internationally benchmarked music examinations in both Theory and Performance through its partner examination boards.</p>
+        <p style="font-size:.92rem;color:rgba(255,255,255,.88);line-height:1.8;margin-bottom:1.5rem;">Prepare for music theory, instrumental and vocal examinations with ABRSM, London College of Music Examinations and Trinity College London. Examination entry and preparation are arranged separately from lesson tuition.</p>
         <div class="exam-cols">
           <div class="exam-col">
             <h4>Theory</h4>
@@ -1102,25 +1610,61 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
               <li>Classical &amp; Contemporary</li>
             </ul>
           </div>
-          <div class="exam-col">
-            <h4>Advanced Certificate</h4>
-            <ul>
-              <li>TCL Level 4 Certificate for Music Educators (Trinity CME)</li>
-            </ul>
-            <br>
-            <h4>Diploma Qualifications</h4>
-            <ul>
-              <li>Associate Diploma (ATCL)</li>
-              <li>Licentiate Diploma (LTCL)</li>
-              <li>Fellowship Diploma (FTCL)</li>
-              <li>Diploma in Music Teaching and Education (ABRSM)</li>
-              <li>Diploma in Music Performance (ABRSM)</li>
-            </ul>
+        </div>
+        <div class="exam-upcoming" aria-labelledby="upcoming-qualifications-title">
+          <div class="exam-upcoming-heading">
+            <div>
+              <span class="exam-upcoming-label">Planned future offering</span>
+              <h4 id="upcoming-qualifications-title">Upcoming qualifications</h4>
+            </div>
+            <p>These qualifications are planned for the future and are not yet offered by LSM.</p>
+          </div>
+          <div class="exam-upcoming-groups">
+            <div>
+              <h5>Advanced Certificate</h5>
+              <ul>
+                <li>TCL Level 4 Certificate for Music Educators (Trinity CME)</li>
+              </ul>
+            </div>
+            <div>
+              <h5>Diploma Qualifications</h5>
+              <ul>
+                <li>Associate Diploma (ATCL)</li>
+                <li>Licentiate Diploma (LTCL)</li>
+                <li>Fellowship Diploma (FTCL)</li>
+                <li>Diploma in Music Teaching and Education (ABRSM)</li>
+                <li>Diploma in Music Performance (ABRSM)</li>
+              </ul>
+            </div>
           </div>
         </div>
         <div class="exam-notice">
           <strong>Important:</strong> A pass in Grade 5 Music Theory is compulsory for candidates wishing to progress to Grades 6–8 Practical Examinations.
         </div>
+        <button class="exam-info-trigger" type="button" onclick="document.getElementById('examInfoDialog').showModal()">View exam fees and entry information</button>
+        <dialog class="exam-info-dialog" id="examInfoDialog" aria-labelledby="exam-info-title">
+          <div class="exam-info-content">
+            <h2 id="exam-info-title">International music examinations</h2>
+            <p>Lilongwe School of Music can help students arrange examination registration and payment for ABRSM, London College of Music Examinations (LCME) and Trinity College London. Theory and performance exam entry is separate from lessons and coaching.</p>
+            <h3>Indicative theory examination fees</h3>
+            <p>These are estimated Malawi kwacha conversions for theory exams. Fees can change with exchange rates and examination-board charges.</p>
+            <div class="exam-fee-table-wrap">
+              <table class="exam-fee-table">
+                <thead><tr><th>Grade</th><th>ABRSM</th><th>LCME</th><th>Trinity</th></tr></thead>
+                <tbody>
+                  <tr><th>1</th><td>K488,000</td><td>K392,000</td><td>K336,000</td></tr>
+                  <tr><th>2</th><td>K512,000</td><td>K432,000</td><td>K352,000</td></tr>
+                  <tr><th>3</th><td>K520,000</td><td>K440,000</td><td>K384,000</td></tr>
+                  <tr><th>4</th><td>K544,000</td><td>K448,000</td><td>K416,000</td></tr>
+                  <tr><th>5</th><td>K560,000</td><td>K504,000</td><td>K456,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Before booking</h3>
+            <p>Coaching is charged separately. ABRSM candidates complete three internal assessments before being recommended for the actual examination. Examination entry requirements and the final invoice, including LCME international entry charges, must be confirmed before payment.</p>
+            <form method="dialog"><button class="exam-info-close">Close</button></form>
+          </div>
+        </dialog>
       </div>
       <div class="schedule-row reveal">
         <div style="flex-basis:100%;margin-bottom:.5rem;">
@@ -1134,8 +1678,8 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           <div class="sday">Saturday</div>
           <div class="stime">4:00 PM – 7:30 PM</div>
         </div>
-        <div style="flex:2;min-width:240px;padding:1.4rem 1.8rem;background:rgba(26,53,97,.15);border:1px solid rgba(200,168,75,.1);display:flex;align-items:center;">
-          <p style="font-size:.84rem;color:rgba(255,255,255,.45);line-height:1.85;">Flexible part-time schedule designed to allow students to balance academic and professional commitments with music education.</p>
+        <div style="flex:2;min-width:240px;padding:1.4rem 1.8rem;background:rgba(26,53,97,.15);border:1px solid rgba(111,157,179,.1);display:flex;align-items:center;">
+          <p>Flexible part-time classes help students balance music study with school, work and other commitments.</p>
         </div>
         <div style="display:flex;align-items:center;padding:1rem;">
           <!-- FIX: was #enrolment-form (non-existent anchor), now correctly points to #booking -->
@@ -1146,7 +1690,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     <div class="prog-panel" id="prog-perf">
       <div class="perf-grid reveal">
         <div class="perf-card">
-          <div class="pf-icon">🎺</div>
+          <div class="pf-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-ensemble"></use></svg></div>
           <h3>Orchestra &amp; Ensemble</h3>
           <ul>
             <li>Full orchestra presentations</li>
@@ -1156,7 +1700,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </ul>
         </div>
         <div class="perf-card">
-          <div class="pf-icon">🎟️</div>
+          <div class="pf-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-ticket"></use></svg></div>
           <h3>Ticketed Concerts</h3>
           <ul>
             <li>Public concerts and staged performances</li>
@@ -1166,7 +1710,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </ul>
         </div>
         <div class="perf-card">
-          <div class="pf-icon">📅</div>
+          <div class="pf-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-calendar"></use></svg></div>
           <h3>Event Bookings</h3>
           <p style="margin-bottom:.6rem;">Professional musicians for hire:</p>
           <ul>
@@ -1178,7 +1722,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
           </ul>
         </div>
         <div class="perf-card">
-          <div class="pf-icon">⭐</div>
+          <div class="pf-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-star"></use></svg></div>
           <h3>Solo Performers</h3>
           <ul>
             <li>Instrumental soloists</li>
@@ -1206,7 +1750,12 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <span class="tag-label">Admissions</span>
       <h2 class="section-title">Join LSM Begin Your Musical Journey</h2>
       <div class="gold-rule"></div>
-      <p class="section-intro">LSM welcomes students of all ages and levels from beginners discovering music for the first time to advanced musicians pursuing diploma qualifications.</p>
+      <p class="section-intro">LSM welcomes students of all ages and levels, from beginners discovering music for the first time to advanced musicians preparing for graded examinations. Advanced certificates and diplomas are planned for the future and are not yet offered.</p>
+    </div>
+    <div class="admissions-fees">
+      <h3>Lesson fees</h3>
+      <p><strong>Student registration:</strong> K20,000. <strong>Term tuition:</strong> K360,000 for eight classes per term.</p>
+      <p>Monthly payment arrangements are available. If you are interested, please contact us to enquire. For home lessons, tutor travel costs are charged separately and depend on your location.</p>
     </div>
     <div class="admissions-layout">
       <div>
@@ -1216,7 +1765,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
             <div class="age-card"><div class="ac-range">5–8</div><div class="ac-label">Junior Beginners</div><p>Foundational music introduction aural training, basic instrument handling, and musical play.</p></div>
             <div class="age-card"><div class="ac-range">9–13</div><div class="ac-label">Junior Students</div><p>Structured instrument lessons with early examination preparation from Initial Grade.</p></div>
             <div class="age-card"><div class="ac-range">14–17</div><div class="ac-label">Senior Students</div><p>Advanced technique, ensemble training, and Grade 1–8 examination preparation.</p></div>
-            <div class="age-card"><div class="ac-range">18+</div><div class="ac-label">Adult Learners</div><p>All levels welcome. Flexible scheduling for working adults and diploma candidates.</p></div>
+            <div class="age-card"><div class="ac-range">18+</div><div class="ac-label">Adult Learners</div><p>All levels welcome. Flexible scheduling for working adults and graded-exam preparation.</p></div>
           </div>
         </div>
         <div class="reveal" style="margin-top:2rem;">
@@ -1255,6 +1804,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 <section id="upcoming-events" class="section" aria-labelledby="upcoming-events-title">
   <div class="container">
     <div class="upcoming-events-heading">
+      <span class="events-kicker">On the calendar</span>
       <h2 id="upcoming-events-title">Upcoming Events</h2>
       <div class="event-view-tabs" role="tablist" aria-label="Choose event view">
         <button class="event-view-tab" id="upcoming-events-tab" type="button" role="tab" aria-selected="true" aria-controls="upcoming-events-panel">Upcoming</button>
@@ -1291,7 +1841,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     </div>
     <div class="events-grid reveal">
       <div class="event-card">
-        <div class="ec-icon">🎼</div>
+        <div class="ec-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-note"></use></svg></div>
         <h3>Public Concerts</h3>
         <p>Staged concerts featuring LSM students and faculty, open to the public.</p>
         <ul>
@@ -1303,7 +1853,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         </ul>
       </div>
       <div class="event-card">
-        <div class="ec-icon">🎻</div>
+        <div class="ec-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-violin"></use></svg></div>
         <h3>School Orchestra Performances</h3>
         <p>LSM's orchestra performs at institutional events, competitions, and collaborative concerts.</p>
         <ul>
@@ -1315,7 +1865,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         </ul>
       </div>
       <div class="event-card">
-        <div class="ec-icon">🎩</div>
+        <div class="ec-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-briefcase"></use></svg></div>
         <h3>Corporate &amp; Private Bookings</h3>
         <p>Professional musicians available for hire delivering world-class musical experiences.</p>
         <ul>
@@ -1351,7 +1901,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <div class="approach-item"><div class="ap-num">02</div><h4>Musical Expression</h4><p>Cultivating interpretation, phrasing, and emotional depth through repertoire study and performance development.</p></div>
       <div class="approach-item"><div class="ap-num">03</div><h4>Ensemble Training</h4><p>From the earliest stages, students participate in ensemble and orchestra settings developing collaborative musicianship.</p></div>
       <div class="approach-item"><div class="ap-num">04</div><h4>Performance Readiness</h4><p>Regular performance opportunities ensure students are confident, stage-ready, and prepared for examinations.</p></div>
-      <div class="approach-item"><div class="ap-num">05</div><h4>Exam Pathway</h4><p>A clear, structured examination pathway from Initial Grade through to Diploma level.</p></div>
+      <div class="approach-item"><div class="ap-num">05</div><h4>Exam Pathway</h4><p>A clear, structured examination pathway from Initial Grade through Grade 8, with advanced qualifications planned for the future.</p></div>
       <div class="approach-item"><div class="ap-num">06</div><h4>Discipline &amp; Consistency</h4><p>A structured practice culture that builds habits of excellence throughout every student's conservatory journey.</p></div>
     </div>
   </div>
@@ -1367,7 +1917,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     </div>
     <div class="why-grid reveal">
       <div class="why-item"><div class="why-num">01</div><div class="why-body"><h4>Conservatory-Level Curriculum</h4><p>Structured programs modelled on international conservatory best practice and guided by globally recognized examination frameworks.</p></div></div>
-      <div class="why-item"><div class="why-num">02</div><div class="why-body"><h4>International Exam Preparation</h4><p>Comprehensive preparation from Initial Grade through Grade 8 and Diploma levels.</p></div></div>
+      <div class="why-item"><div class="why-num">02</div><div class="why-body"><h4>International Exam Preparation</h4><p>Comprehensive preparation from Initial Grade through Grade 8. Advanced certificates and diplomas are planned but not yet offered.</p></div></div>
       <div class="why-item"><div class="why-num">03</div><div class="why-body"><h4>Ensemble &amp; Orchestra Training</h4><p>Students join orchestral and ensemble settings from the beginning developing professional musicianship.</p></div></div>
       <div class="why-item"><div class="why-num">04</div><div class="why-body"><h4>Performance Development</h4><p>Access to real-world concerts, recitals, and professional event bookings from early in the student journey.</p></div></div>
       <div class="why-item"><div class="why-num">05</div><div class="why-body"><h4>Experienced Faculty</h4><p>Qualified and dedicated instructors committed to each student's individual growth and artistic expression.</p></div></div>
@@ -1386,10 +1936,10 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <p class="partners-note">LSM collaborates with the world's leading international music examination boards and institutions ensuring all students receive globally recognized certification and internationally benchmarked training.</p>
     </div>
     <div class="partners-grid reveal">
-      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/LCME Logo.webp" alt="LCME"><span><center>London College of Music Examinations</center></span></div>
-      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/Trinity_Centre_75333_logo_purple.png" alt="Trinity College London"><span><center>Trinity College London</center></span></div>
-      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/ABRSM logo.webp" alt="ABRSM"><span><center>ABRSM</center></span></div>
-      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/University of West London logo.webp" alt="London College of Music"><span><center>University of West London</center></span></div>
+      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/LCME Logo.webp" alt="LCME" loading="lazy" decoding="async"><span><center>London College of Music Examinations</center></span></div>
+      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/Trinity_Centre_75333_logo_purple.png" alt="Trinity College London" loading="lazy" decoding="async"><span><center>Trinity College London</center></span></div>
+      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/ABRSM logo.webp" alt="ABRSM" loading="lazy" decoding="async"><span><center>ABRSM</center></span></div>
+      <div class="partner-cell"><img src="Images/Logos/Partiners Logos/University of West London logo.webp" alt="London College of Music" loading="lazy" decoding="async"><span><center>London College of Music</center></span></div>
     </div>
   </div>
 </section>
@@ -1405,12 +1955,12 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     </div>
     <div class="reveal">
       <div class="slideshow-wrap" id="slideshow">
-        <img src="Images/Student life photos/Student life (1).jpg" alt="Student Life 1" class="active">
-        <img src="Images/Student life photos/Student life (2).jpg" alt="Student Life 2">
-        <img src="Images/Student life photos/Student life (3).jpg" alt="Student Life 3">
-        <img src="Images/Student life photos/Student life (4).jpg" alt="Student Life 4">
-        <img src="Images/Student life photos/Student life (5).jpg" alt="Student Life 5">
-        <img src="Images/Student life photos/Student life (6).jpg" alt="Student Life 6">
+        <img src="Images/Student life photos/Student life (1).jpg" alt="Student Life 1" class="active" loading="lazy" decoding="async">
+        <img src="Images/Student life photos/Student life (2).jpg" alt="Student Life 2" loading="lazy" decoding="async">
+        <img src="Images/Student life photos/Student life (3).jpg" alt="Student Life 3" loading="lazy" decoding="async">
+        <img src="Images/Student life photos/Student life (4).jpg" alt="Student Life 4" loading="lazy" decoding="async">
+        <img src="Images/Student life photos/Student life (5).jpg" alt="Student Life 5" loading="lazy" decoding="async">
+        <img src="Images/Student life photos/Student life (6).jpg" alt="Student Life 6" loading="lazy" decoding="async">
       </div>
       <div class="slide-dots" id="slideDots">
         <div class="slide-dot active" onclick="goSlide(0)"></div>
@@ -1429,20 +1979,20 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
   <div class="container">
     <div class="section-header">
       <span class="tag-label">Photo Gallery</span>
-      <h2 class="section-title">LSM Orchestra in Performance</h2>
+      <h2 class="section-title">LSM Open Orchestra in Performance</h2>
       <div class="gold-rule"></div>
       <p class="section-intro">Moments from rehearsals, concerts, and community performances at Lilongwe School of Music.</p>
     </div>
     <div class="slideshow-wrap reveal" id="gallery-slideshow">
       <button id="gallery-play-pause" class="play-pause-btn" onclick="toggleGallerySlideshow()">▶</button>
-      <img src="Images/Conductor.jpg" alt="Conductor" class="active">
-      <img src="Images/Horn player.jpg" alt="Horn Player">
-      <img src="Images/LSM Ensemble.jpg" alt="LSM Ensemble">
-      <img src="Images/LSM in performance.jpg" alt="LSM in Performance">
-      <img src="Images/LSM Orchestra 2.jpg" alt="LSM Orchestra 2">
-      <img src="Images/LSM Orchestra 3.jpg" alt="LSM Orchestra 3">
-      <img src="Images/LSM Orchestra.jpg" alt="LSM Orchestra">
-      <img src="Images/LSM With Chaminade Orchestra.jpg" alt="LSM with Chaminade Orchestra">
+      <img src="Images/Conductor.jpg" alt="Conductor" class="active" loading="lazy" decoding="async">
+      <img src="Images/Horn player.jpg" alt="Horn Player" loading="lazy" decoding="async">
+      <img src="Images/LSM Ensemble.jpg" alt="LSM Ensemble" loading="lazy" decoding="async">
+      <img src="Images/LSM in performance.jpg" alt="LSM in Performance" loading="lazy" decoding="async">
+      <img src="Images/LSM Orchestra 2.jpg" alt="LSM Open Orchestra performing" loading="lazy" decoding="async">
+      <img src="Images/LSM Orchestra 3.jpg" alt="LSM Open Orchestra performing" loading="lazy" decoding="async">
+      <img src="Images/LSM Orchestra.jpg" alt="LSM Open Orchestra performing" loading="lazy" decoding="async">
+      <img src="Images/LSM With Chaminade Orchestra.jpg" alt="LSM with Chaminade Orchestra" loading="lazy" decoding="async">
     </div>
     <div class="slide-dots" id="gallery-slideDots">
       <div class="slide-dot active" onclick="goSlideGallery(0)"></div>
@@ -1469,15 +2019,15 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     <div class="video-container reveal">
       <div style="position:relative;max-width:800px;margin:0 auto;">
         <div id="videoThumbnail" style="position:relative;width:100%;background:#000;border-radius:6px;overflow:hidden;cursor:pointer;">
-          <img src="Images/LSM Orchestra.jpg" alt="Malawi National Anthem" style="width:100%;height:auto;display:block;opacity:.8;transition:opacity .3s;"/>
+          <img src="Images/LSM Orchestra.jpg" alt="Malawi National Anthem" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;opacity:.8;transition:opacity .3s;"/>
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);">
-            <button id="playVideoBtn" style="width:80px;height:80px;border-radius:50%;background:var(--gold);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:2rem;transition:all .3s;box-shadow:0 8px 28px rgba(200,168,75,.35);">▶</button>
+            <button id="playVideoBtn" style="width:80px;height:80px;border-radius:50%;background:var(--gold);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:2rem;transition:all .3s;box-shadow:0 8px 28px rgba(111,157,179,.35);">▶</button>
           </div>
           <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,.6),transparent);padding:20px;color:#fff;font-family:var(--ff-display);">
             <p style="margin:0;font-size:1.2rem;font-weight:600;">Malawi National Anthem</p>
           </div>
         </div>
-        <video id="videoPlayer" controls style="width:100%;max-width:800px;display:none;margin:0 auto;border-radius:6px;">
+        <video id="videoPlayer" controls preload="none" style="width:100%;max-width:800px;display:none;margin:0 auto;border-radius:6px;">
           <source src="Videos/Malawi National Anthem.mp4" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -1496,31 +2046,30 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 <section id="open-orchestra" class="section">
   <div class="container">
     <div class="section-header">
-      <span class="tag-label">Founded by Lilongwe School of Music</span>
+      <span class="tag-label">Orchestra membership and performances</span>
       <h2 class="section-title">LSM Open Orchestra</h2>
       <div class="gold-rule"></div>
-      <p class="section-intro">An independent orchestra identity, supported by the musical foundation of Lilongwe School of Music.</p>
+      <p class="section-intro">Join rehearsals and performances as an LSM Open Orchestra member. Orchestra membership is separate from academic music lessons, and you can choose to take part in either activity or both.</p>
     </div>
     <div class="reveal">
       <div class="open-orchestra-intro">
         <div>
           <h3 class="orchestra-section-title">About us</h3>
-          <p>LSM Open Orchestra is an orchestra founded by Lilongwe School of Music. We bring musicians together to prepare and perform orchestral programmes with care, commitment and artistic purpose.</p>
-          <p>We are building the orchestra step by step: developing our musicians, establishing our sound and presenting performances for audiences in Malawi. Each project is an opportunity to make meaningful music, work well together and grow as an ensemble.</p>
-          <p>The orchestra has its own identity and artistic direction, supported by the musical foundation of Lilongwe School of Music.</p>
-          <p>Classical music is at the heart of both Lilongwe School of Music and LSM Open Orchestra. Our performances will also include contemporary music and local instruments, reflecting the musical tastes and traditions of the community.</p>
+          <p>LSM Open Orchestra brings musicians together for rehearsals, orchestral preparation and public performances.</p>
+          <p>Musicians develop ensemble skills, prepare programmes together and perform classical, contemporary and locally rooted music for audiences in Malawi.</p>
+          <p>You do not need to enrol for academic lessons to apply for orchestra membership. Students who want both music lessons and orchestra participation complete the two separate registration processes.</p>
         </div>
-        <img class="open-orchestra-image" src="Images/LSM Orchestra.jpg" alt="LSM musicians performing together">
+        <img class="open-orchestra-image" src="Images/LSM Orchestra.jpg" alt="LSM musicians performing together" loading="lazy" decoding="async">
       </div>
 
       <div class="open-orchestra-details">
         <div class="open-orchestra-section">
           <h3 class="orchestra-section-title">Membership and recruitment</h3>
-          <p>LSM Open Orchestra welcomes applications from musicians who are interested in orchestral performance and meet the requirements of an advertised position.</p>
+          <p>Musicians interested in rehearsals and performances can apply when positions are advertised. Each notice explains the instruments needed, eligibility, audition or assessment process, rehearsal schedule and application deadline.</p>
           <p>Lilongwe School of Music students will receive first consideration as the orchestra seeks to support and develop their artistry. Musicians from outside the school are also welcome to apply.</p>
-          <p>Membership applications will be invited when positions are advertised for orchestral instruments and local instruments. Interested musicians must complete the application form provided for that recruitment period and submit any requested supporting materials. Applications are reviewed for each opening, and selection depends on the instruments needed, the musical requirements and the needs of the orchestra.</p>
+          <p>Applications are reviewed for each opening, and selection depends on the musical requirements and the needs of the orchestra.</p>
           <p>Membership is renewed annually. Members who wish to continue must reapply when the annual renewal process is announced. Renewal and selection will depend on the orchestra's needs and the member's participation and readiness.</p>
-          <p class="open-orchestra-payment"><strong>Project-based engagement:</strong> Musicians are engaged and paid on a project and performance basis. Payment relates to a specific project or performance, according to the terms communicated for that engagement. It is not a fixed hourly wage or monthly salary, and payment is not guaranteed between projects. Each project announcement or agreement will explain the payment amount, what it covers and when it will be made.</p>
+          <p class="open-orchestra-payment"><strong>Orchestra fees:</strong> Registration is K20,000 and annual membership is K120,000. Registration covers the orchestra registration process; the annual fee covers membership. These are separate from academic student registration (K20,000) and lesson tuition. You can join the orchestra without enrolling for lessons.</p>
         </div>
         <div class="open-orchestra-section">
           <h3 class="orchestra-section-title">Requirements to apply</h3>
@@ -1566,7 +2115,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <span class="tag-label">Our Leadership</span>
       <h2 class="section-title" id="leadership-title">Leadership at LSM</h2>
       <div class="gold-rule"></div>
-      <p class="section-intro">Our leadership team supports the work of Lilongwe School of Music and LSM Open Orchestra, bringing together artistic direction, planning, operations and financial stewardship.</p>
+      <p class="section-intro">Our leadership team supports Lilongwe School of Music and LSM Open Orchestra, bringing together artistic direction, planning, operations and financial stewardship.</p>
     </div>
     <div class="leadership-grid reveal">
       <article class="leadership-card">
@@ -1626,7 +2175,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     </div>
     <div class="partnership-grid reveal">
       <div class="partnership-card">
-        <div class="pc-icon">🎻</div>
+        <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-violin"></use></svg></div>
         <h3>Instrument Donations</h3>
         <p>Donate musical instruments to equip our students and expand our inventory.</p>
         <ul>
@@ -1637,7 +2186,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         <a href="#booking" class="btn btn-outline-gold">Learn More</a>
       </div>
       <div class="partnership-card">
-        <div class="pc-icon">🤝</div>
+        <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-people"></use></svg></div>
         <h3>Corporate Partnerships</h3>
         <p>Partner with LSM for sponsorships, events, and community outreach programs.</p>
         <ul>
@@ -1648,7 +2197,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         <a href="#booking" class="btn btn-outline-gold">Partner With Us</a>
       </div>
       <div class="partnership-card">
-        <div class="pc-icon">💰</div>
+        <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-donation"></use></svg></div>
         <h3>Financial Donations</h3>
         <p>Support our mission through monetary contributions that fund scholarships and operations.</p>
         <ul>
@@ -1659,7 +2208,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         <a href="#booking" class="btn btn-outline-gold">Donate Now</a>
       </div>
       <div class="partnership-card">
-        <div class="pc-icon">📚</div>
+        <div class="pc-icon"><svg class="line-icon" aria-hidden="true"><use href="#icon-book"></use></svg></div>
         <h3>Educational Partnerships</h3>
         <p>Collaborate on academic programs, research, and curriculum development.</p>
         <ul>
@@ -1684,7 +2233,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     <div class="test-grid reveal">
       <div class="test-card"><blockquote>"LSM has transformed my musical journey. The conservatory-level training and performance opportunities are truly exceptional."</blockquote><cite>LSM Instrumental Student</cite></div>
       <div class="test-card"><blockquote>"Highly structured lessons, supportive instructors, and a genuine pathway to excellence. I could not recommend LSM more highly."</blockquote><cite>LSM Vocal Student</cite></div>
-      <div class="test-card"><blockquote>"The ensemble training changed how I think about music. Playing in the orchestra gave me confidence I never had before."</blockquote><cite>LSM Orchestra Member</cite></div>
+      <div class="test-card"><blockquote>"The ensemble training changed how I think about music. Playing in the orchestra gave me confidence I never had before."</blockquote><cite>LSM Open Orchestra member</cite></div>
     </div>
   </div>
 </section>
@@ -1715,7 +2264,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
         <h3>Contact Information</h3>
         <ul>
           <li>
-            <span class="ci-icon-box">📞</span>
+            <span class="ci-icon-box"><svg class="line-icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span>
             <div>
               <strong>Phone</strong>
               <a href="tel:+265981448075">+265 981 448 075</a>
@@ -1723,21 +2272,21 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
             </div>
           </li>
           <li>
-            <span class="ci-icon-box">✉️</span>
+            <span class="ci-icon-box"><svg class="line-icon" aria-hidden="true"><use href="#icon-mail"></use></svg></span>
             <div>
               <strong>Email</strong>
               <a href="mailto:lilongweschoolofmusic.lsm@yahoo.com">lilongweschoolofmusic.lsm@gmail.com & lilongweschoolofmusic.lsm@yahoo.com </a>
             </div>
           </li>
           <li>
-            <span class="ci-icon-box">📍</span>
+            <span class="ci-icon-box"><svg class="line-icon" aria-hidden="true"><use href="#icon-pin"></use></svg></span>
             <div>
               <strong>Location</strong>
               <span>Lilongwe Area 21 Chilinde (Chiwoko TDC Buliding), Malawi</span>
             </div>
           </li>
           <li>
-            <span class="ci-icon-box">🟢</span>
+            <span class="ci-icon-box"><svg class="line-icon" aria-hidden="true"><use href="#icon-message"></use></svg></span>
             <div>
               <strong>WhatsApp</strong>
               <a href="https://wa.me/265981448075?text=Hello%20from%20LSM%20website" target="_blank">WhatsApp Us</a>
@@ -1757,10 +2306,10 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
       <div class="booking-form-panel">
         <div class="form-card">
           <div class="form-tab-nav">
-            <button class="form-tab-nav-btn active" data-ftab="enrol">🎓 Enrolment</button>
-            <button class="form-tab-nav-btn" data-ftab="perf">🎻 Performance</button>
-            <button class="form-tab-nav-btn" data-ftab="gen">✉️ Enquiry</button>
-            <button class="form-tab-nav-btn" data-ftab="part">💝 Partnership &amp; Donations</button>
+            <button class="form-tab-nav-btn active" data-ftab="enrol"><svg class="line-icon" aria-hidden="true"><use href="#icon-graduate"></use></svg>Enrolment</button>
+            <button class="form-tab-nav-btn" data-ftab="perf"><svg class="line-icon" aria-hidden="true"><use href="#icon-note"></use></svg>Performance</button>
+            <button class="form-tab-nav-btn" data-ftab="gen"><svg class="line-icon" aria-hidden="true"><use href="#icon-mail"></use></svg>Enquiry</button>
+            <button class="form-tab-nav-btn" data-ftab="part"><svg class="line-icon" aria-hidden="true"><use href="#icon-heart"></use></svg>Partnership &amp; Donations</button>
           </div>
 
           <!-- ENROLMENT FORM -->
@@ -1846,8 +2395,8 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
               <button type="button" class="btn-form-submit" id="btn_enrol" onclick="submitLSMForm('enrol')">
                 <span class="fspinner" id="spin_enrol"></span><span>Submit Application</span>
               </button>
-              <div class="form-notice ok" id="ok_enrol">✅ &nbsp;Thank you! Your application has been received. We'll contact you within 2-3 business days.</div>
-              <div class="form-notice err" id="err_enrol">⚠️ &nbsp;Something went wrong. Please email us directly or try again.</div>
+              <div class="form-notice ok" id="ok_enrol">Thank you! Your application has been received. We'll contact you within 2-3 business days.</div>
+              <div class="form-notice err" id="err_enrol">Something went wrong. Please email us directly or try again.</div>
             </form>
           </div>
 
@@ -1913,8 +2462,8 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
               <button type="button" class="btn-form-submit" id="btn_perf" onclick="submitLSMForm('perf')">
                 <span class="fspinner" id="spin_perf"></span><span>Request Quote</span>
               </button>
-              <div class="form-notice ok" id="ok_perf">✅ &nbsp;Thank you! Your booking request has been received. We'll contact you with a quote within 2-3 business days.</div>
-              <div class="form-notice err" id="err_perf">⚠️ &nbsp;Something went wrong. Please email us directly or try again.</div>
+              <div class="form-notice ok" id="ok_perf">Thank you! Your booking request has been received. We'll contact you with a quote within 2-3 business days.</div>
+              <div class="form-notice err" id="err_perf">Something went wrong. Please email us directly or try again.</div>
             </form>
           </div>
 
@@ -1953,8 +2502,8 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
               <button type="button" class="btn-form-submit" id="btn_gen" onclick="submitLSMForm('gen')">
                 <span class="fspinner" id="spin_gen"></span><span>Send Enquiry</span>
               </button>
-              <div class="form-notice ok" id="ok_gen">✅ &nbsp;Thank you! Your message has been received. We'll get back to you shortly.</div>
-              <div class="form-notice err" id="err_gen">⚠️ &nbsp;Something went wrong. Please email us directly or try again.</div>
+              <div class="form-notice ok" id="ok_gen">Thank you! Your message has been received. We'll get back to you shortly.</div>
+              <div class="form-notice err" id="err_gen">Something went wrong. Please email us directly or try again.</div>
             </form>
           </div>
 
@@ -2008,8 +2557,8 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
               <button type="button" class="btn-form-submit" id="btn_part" onclick="submitLSMForm('part')">
                 <span class="fspinner" id="spin_part"></span><span>Submit Partnership Proposal</span>
               </button>
-              <div class="form-notice ok" id="ok_part">✅ &nbsp;Thank you! Your partnership proposal has been received. We'll contact you shortly.</div>
-              <div class="form-notice err" id="err_part">⚠️ &nbsp;Something went wrong. Please email us directly or try again.</div>
+              <div class="form-notice ok" id="ok_part">Thank you! Your partnership proposal has been received. We'll contact you shortly.</div>
+              <div class="form-notice err" id="err_part">Something went wrong. Please email us directly or try again.</div>
             </form>
           </div>
 
@@ -2024,7 +2573,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 <section class="footer-intro-band" aria-label="Support Lilongwe School of Music">
   <div class="footer-intro-inner">
     <div class="footer-logo-panel">
-      <img src="Monograms/LSM Monogram (2).png" alt="Lilongwe School of Music monogram">
+      <img src="Monograms/LSM Monogram (1).png" alt="Lilongwe School of Music monogram" loading="lazy" decoding="async">
     </div>
     <div class="footer-intro-copy">
       <h2>Music education. Shared ambition. A global outlook.</h2>
@@ -2042,7 +2591,7 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="footer-brand-logo" href="#home" aria-label="Lilongwe School of Music home">
-          <img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music">
+          <img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music" loading="lazy" decoding="async">
         </a>
         <div class="fb-sub">Performance Art Theatre · Orchestra · Music Education</div>
         <p>Music education, performance and ensemble opportunities in Lilongwe, Malawi.</p>
@@ -2128,6 +2677,7 @@ var FORMSPREE = {
 function toggleMobileNav() {
   var btn   = document.getElementById('hamburger');
   var panel = document.getElementById('mobilePanel');
+  panel.style.top = document.getElementById('topbar').getBoundingClientRect().bottom + 'px';
   var open  = panel.classList.toggle('open');
   btn.classList.toggle('open', open);
   btn.setAttribute('aria-expanded', open);
@@ -2167,9 +2717,9 @@ var upcomingEvents = [
 var pastEvents = [
   {
     dateLabel: 'March 2026',
-    title: 'LSM Orchestra Opening Night',
+    title: 'LSM Open Orchestra Opening Night',
     image: 'Images/LSM Orchestra.jpg',
-    imageAlt: 'LSM Orchestra performing on opening night'
+    imageAlt: 'LSM Open Orchestra performing on opening night'
   },
   {
     title: 'Collaboration with Chaminade Orchestra',

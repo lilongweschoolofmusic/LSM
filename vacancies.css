@@ -2,14 +2,14 @@
   --ink: #080c14;
   --navy: #0c1829;
   --blue: #1a3561;
-  --gold: #c8a84b;
-  --gold2: #dfc06a;
-  --gold3: #f0d99a;
-  --cream: #f7f4ec;
-  --off: #edeae0;
+  --gold: #6f9db3;
+  --gold2: #8db4c6;
+  --gold3: #b7d1dc;
+  --cream: #f3f6f7;
+  --off: #e8edf0;
   --text: #1c1e2a;
   --mid: #4a566a;
-  --white: #fdfbf6;
+  --white: #fcfdfe;
   --ff-display: Arial, sans-serif;
   --ff-body: Arial, sans-serif;
   --ease: cubic-bezier(.4,0,.2,1);
@@ -50,7 +50,7 @@ p, h1, h2 {
   inset: 0 0 auto;
   height: 54px;
   background: rgba(8,12,20,.94);
-  border-bottom: 1px solid rgba(200,168,75,.18);
+  border-bottom: 1px solid rgba(111,157,179,.18);
   backdrop-filter: blur(16px);
 }
 
@@ -166,7 +166,7 @@ p, h1, h2 {
 .vacancies-page {
   min-height: 100vh;
   background:
-    radial-gradient(ellipse at 15% 15%, rgba(200,168,75,.08), transparent 36rem),
+    radial-gradient(ellipse at 15% 15%, rgba(111,157,179,.08), transparent 36rem),
     linear-gradient(180deg, #0c1829 0, #0c1829 14rem, #18243a 25rem, #d9d8d3 39rem, var(--cream) 55rem);
 }
 
@@ -227,9 +227,9 @@ p, h1, h2 {
   overflow: hidden;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  border: 1px solid rgba(200,168,75,.2);
+  border: 1px solid rgba(111,157,179,.2);
   border-radius: 10px;
-  background: rgba(247,244,236,.96);
+  background: rgba(246,249,250,.98);
   box-shadow: 0 18px 55px rgba(8,12,20,.09);
 }
 
@@ -250,7 +250,7 @@ p, h1, h2 {
   height: 38px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(200,168,75,.35);
+  border: 1px solid rgba(111,157,179,.35);
   border-radius: 50%;
   background: var(--white);
   color: var(--navy);
@@ -315,9 +315,9 @@ p, h1, h2 {
   display: grid;
   place-items: center;
   margin-bottom: 20px;
-  border: 1px solid rgba(200,168,75,.4);
+  border: 1px solid rgba(111,157,179,.4);
   border-radius: 50%;
-  background: rgba(200,168,75,.08);
+  background: rgba(111,157,179,.08);
 }
 
 .flyer-mark svg {
