@@ -17,8 +17,6 @@
 
 <!-- Canonical -->
 <link rel="canonical" href="https://lilongweschoolofmusic.github.io/LSM/">
-<link rel="preload" as="image" href="Images/Background%20186%20optimized.jpg" fetchpriority="high">
-
 <!-- Open Graph -->
 <meta property="og:title" content="Lilongwe School of Music | Music Lessons in Malawi">
 <meta property="og:description" content="Professional music training in Lilongwe. Piano, violin, voice, orchestra and international exam preparation.">
@@ -55,6 +53,7 @@
   --gold: #6f9db3;
   --gold2: #8db4c6;
   --gold3: #b7d1dc;
+  --orange: #e19a52;
   --cream: #f3f6f7;
   --off: #e8edf0;
   --mist: #cbd6dc;
@@ -99,7 +98,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 }
 
 /* ──────────────── UTILITY ──────────────── */
-.container { max-width:1200px; margin:0 auto; padding:0 5%; }
+.container { width:100%; max-width:1400px; margin:0 auto; padding:0; }
 .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
 .tag-label { display:inline-block; font-family:var(--ff-body); font-size:.65rem; font-weight:600; letter-spacing:.35em; text-transform:uppercase; color:var(--navy); margin-bottom:.9rem; }
 #programs .tag-label, #events .tag-label, #approach .tag-label { color:#fff; }
@@ -134,10 +133,11 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 ═══════════════════════════════════════════════ */
 #topbar { position:fixed; top:0; left:0; right:0; z-index:200; height:54px; background:var(--navy); transition:background .3s, box-shadow .3s; }
 #topbar.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.5); }
-.top-row { display:flex; align-items:center; justify-content:space-between; height:54px; padding:0 5%; gap:1rem; }
+.top-row { display:flex; width:min(1400px,90%); align-items:center; justify-content:space-between; height:54px; margin:0 auto; padding:0; gap:1rem; }
 .nav-brand-group { display:flex; align-items:center; gap:.8rem; }
-.nav-brand { display:flex; align-items:center; gap:.9rem; cursor:pointer; }
-.nav-brand img { display:block; width:auto; max-width:150px; height:44px; object-fit:contain; }
+.nav-brand { display:flex; align-items:center; gap:.55rem; cursor:pointer; }
+.nav-brand img { display:block; width:34px; height:42px; object-fit:contain; }
+.nav-brand-name { color:#fff; font-size:.58rem; font-weight:700; letter-spacing:.09em; line-height:1.25; text-transform:uppercase; }
 .top-actions { display:flex; align-items:center; justify-content:flex-end; gap:clamp(.5rem,1.2vw,1rem); }
 .top-actions .nav-social { order:0; }
 .top-link { padding:.34rem .55rem; border:1px solid rgba(255,255,255,.35); border-radius:2px; color:#fff; font-size:.62rem; font-weight:700; letter-spacing:.045em; text-transform:uppercase; white-space:nowrap; }
@@ -147,13 +147,15 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .portal-links { order:3; display:flex; align-items:center; gap:.4rem; color:rgba(255,255,255,.6); font-size:.58rem; white-space:nowrap; }
 .portal-links a { color:rgba(255,255,255,.75); }
 .desktop-nav { display:flex; align-items:center; justify-content:center; min-height:39px; margin-top:54px; padding:0 1rem; background:var(--cobalt); }
-.nav-menu { display:flex; align-items:center; justify-content:center; gap:clamp(1rem,2vw,2rem); width:100%; list-style:none; }
+.nav-menu { display:flex; align-items:center; justify-content:center; gap:clamp(1rem,2vw,2rem); width:100%; margin:0 auto; list-style:none; }
+@media(min-width:1200px){ .desktop-nav { padding:0; } .nav-menu { width:min(1400px,90%); } }
 .nav-menu a { color:rgba(255,255,255,.92); font-size:.66rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; transition:color .25s, background .25s; padding:5px 4px; position:relative; white-space:nowrap; }
 .nav-menu a::after { content:''; position:absolute; bottom:-2px; left:0; right:0; height:1px; background:var(--gold); transform:scaleX(0); transition:transform .25s; }
 .nav-menu a:hover { color:#fff; }
 .nav-menu a:hover::after { transform:scaleX(1); }
 .nav-menu a[aria-current="page"] { border-radius:16px; background:rgba(255,255,255,.16); }
 .top-actions .nav-social { display:flex; align-items:center; gap:.6rem; }
+@media(max-width:1100px){ .nav-menu { gap:clamp(.5rem,1vw,.75rem); } }
 
 /* ── HAMBURGER ── */
 .hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; padding:8px; cursor:pointer; }
@@ -191,21 +193,22 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .mobile-social a:hover { border-color:#fff; color:#fff; }
 .mobile-social a svg { width:18px; height:18px; fill:currentColor; }
 
-@media(max-width:900px){
+@media(max-width:980px){
   .desktop-nav { display:none; }
   .top-actions .nav-social { display:flex; }
   .top-link, .portal-links { display:none; }
   .hamburger { display:flex; }
 }
 @media(max-width:600px){
-  .top-row { gap:.4rem; padding-right:4%; padding-left:4%; }
+  .top-row { gap:.4rem; }
   .top-actions { gap:.4rem; }
-  .nav-brand img { max-width:110px; }
+  .nav-brand img { width:30px; height:38px; }
+  .nav-brand-name { font-size:.52rem; letter-spacing:.07em; }
   .nav-social { gap:.3rem; }
   .nav-social a { width:28px; height:28px; }
 }
 @media(max-width:360px){
-  .nav-brand img { max-width:85px; }
+  .nav-brand img { width:27px; height:35px; }
   .nav-social { gap:.2rem; }
   .nav-social a { width:24px; height:24px; }
   .nav-social a svg { width:12px; height:12px; }
@@ -217,9 +220,10 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
    HERO
 ═══════════════════════════════════════════════ */
 #home { min-height:calc(100vh - 93px); position:relative; display:flex; align-items:center; overflow:hidden; background:var(--ink); }
-.hero-bg { position:absolute; inset:0; background:url('Images/Background 186 optimized.jpg') center/cover no-repeat; opacity:1; filter:none; transform:none; }
-.hero-bg::after { content:''; position:absolute; inset:0; background:rgba(8,12,20,.23); }
-.hero-overlay { position:absolute; inset:0; background:linear-gradient(to bottom,rgba(8,12,20,.43) 0%,rgba(8,12,20,.53) 48%,rgba(8,12,20,.89) 100%); }
+.hero-photo-slideshow { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+.hero-photo-slideshow::before { content:''; position:absolute; inset:0; z-index:1; background:linear-gradient(to bottom,rgba(8,12,20,.36) 0%,rgba(8,12,20,.48) 52%,rgba(8,12,20,.82) 100%),linear-gradient(to right,rgba(8,12,20,.2),rgba(8,12,20,.08)); }
+.hero-photo-slide { position:absolute; inset:0; background-image:var(--hero-slide-image); background-position:center; background-size:cover; opacity:0; transform:scale(1.02); transition:opacity 1s ease; }
+.hero-photo-slide.is-active { opacity:1; }
 .hero-grain { position:absolute; inset:0; opacity:.04; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 .hero-deco { position:absolute; top:0; right:0; width:45%; height:100%; pointer-events:none; overflow:hidden; }
 .hero-deco::before { content:''; position:absolute; top:-10%; right:-5%; width:600px; height:600px; border:1px solid rgba(141,180,198,.16); border-radius:50%; transform:rotate(-20deg); }
@@ -250,6 +254,10 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .hero-stat-card .label { font-size:.75rem; color:rgba(255,255,255,.45); letter-spacing:.1em; margin-top:.3rem; }
 @media(max-width:600px){
   #home { min-height:100vh; }
+  .hero-photo-slideshow { width:100%; }
+  .hero-photo-slide { background-image:none; transform:none; }
+  .hero-photo-slide::before { content:''; position:absolute; inset:-18px; background:var(--hero-slide-image) center/cover no-repeat; filter:blur(18px) brightness(.55); opacity:.55; }
+  .hero-photo-slide::after { content:''; position:absolute; inset:0; background:var(--hero-slide-image) center 38%/cover no-repeat; }
   .hero-content { padding:86px 20px 40px; }
   .hero-monogram { height:clamp(68px,19vw,84px); margin-bottom:1rem; }
   .hero-title { font-size:clamp(2.5rem,11vw,3.2rem); }
@@ -259,6 +267,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 }
 @media(prefers-reduced-motion:reduce){
   .hero-monogram { animation:none; }
+  .hero-photo-slide { transition:none; }
 }
 
 /* ═══════════════════════════════════════════════
@@ -303,7 +312,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .video-window iframe[hidden] { display:none; }
 .youtube-preview { position:relative; display:block; width:100%; overflow:hidden; padding:0; border:0; border-radius:12px; background:var(--navy); color:var(--white); text-align:left; cursor:pointer; }
 .youtube-preview::after { position:absolute; inset:0; background:linear-gradient(180deg,rgba(8,12,20,.12),rgba(8,12,20,.72)); content:""; }
-.youtube-preview img { display:block; width:100%; aspect-ratio:16 / 9; object-fit:cover; transition:transform .45s ease, filter .45s ease; }
+.youtube-preview img { display:block; width:100%; aspect-ratio:16 / 9; object-fit:contain; transition:transform .45s ease, filter .45s ease; }
 .youtube-preview:hover img { transform:scale(1.04); filter:saturate(1.12); }
 .youtube-preview:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
 .youtube-preview-copy { position:absolute; z-index:1; right:1.25rem; bottom:1.25rem; left:1.25rem; display:flex; flex-direction:column; gap:.35rem; }
@@ -370,22 +379,11 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .prog-card p { font-size:.85rem; color:rgba(255,255,255,.45); line-height:1.8; margin-bottom:1rem; }
 .prog-card .pc-tags { display:flex; flex-wrap:wrap; gap:.35rem; }
 .pc-tag { font-size:.65rem; letter-spacing:.08em; border:1px solid rgba(111,157,179,.25); color:#fff; padding:3px 9px; }
-.exam-panel { max-width:900px; margin-top:2rem; border:1px solid rgba(111,157,179,.2); padding:2.5rem; }
-.exam-panel h3 { font-family:var(--ff-display); font-size:1.3rem; color:#fff; margin-bottom:1.2rem; }
-.exam-info-trigger { margin-top:1.3rem; padding:.75rem 1rem; border:1px solid #6f9db3; background:transparent; color:#fff; font:600 .72rem var(--ff-body); letter-spacing:.08em; cursor:pointer; }
-.exam-info-trigger:hover, .exam-info-trigger:focus-visible { background:#6f9db3; color:#102333; }
-.exam-info-dialog { width:min(760px,calc(100% - 2rem)); max-height:min(85vh,900px); margin:auto; padding:0; border:1px solid #b9cbd3; background:#fff; color:#23313b; box-shadow:0 24px 80px rgba(0,0,0,.32); }
-.exam-info-dialog::backdrop { background:rgba(8,12,20,.72); }
-.exam-info-content { padding:clamp(1.25rem,4vw,2.4rem); overflow-y:auto; max-height:min(85vh,900px); }
-.exam-info-dialog h2 { color:#172a3a; font-size:1.55rem; margin-bottom:.55rem; }
-.exam-info-dialog p { color:#435864; font-size:.92rem; line-height:1.7; margin:.6rem 0 1rem; }
-.exam-info-dialog h3 { color:#1d3443; font-size:1rem; margin:1.5rem 0 .6rem; }
-.exam-fee-table-wrap { overflow-x:auto; }
-.exam-fee-table { width:100%; min-width:440px; border-collapse:collapse; font-size:.84rem; }
-.exam-fee-table th, .exam-fee-table td { padding:.65rem .75rem; border:1px solid #d5e0e5; text-align:left; }
-.exam-fee-table th { background:#edf3f5; color:#1d3443; }
-.exam-fee-table td { color:#435864; }
-.exam-info-close { display:inline-flex; margin-top:1.25rem; padding:.7rem 1rem; border:0; background:#172a3a; color:#fff; font:600 .75rem var(--ff-body); cursor:pointer; }
+.exam-panel { width:100%; max-width:1200px; margin:2rem auto 0; border:1px solid rgba(111,157,179,.2); padding:2.5rem; }
+.exam-panel > h3 { font-family:var(--ff-display); font-size:1.3rem; color:#fff; margin-bottom:1.2rem; text-align:center; text-transform:uppercase; letter-spacing:.06em; }
+.exam-page-link { display:inline-flex; align-items:center; gap:.5rem; margin-top:1.3rem; padding:.85rem 1.1rem; border:1px solid var(--gold); background:var(--gold); color:#102333; font-size:.76rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; transition:background .2s, transform .2s; }
+.exam-page-link:hover, .exam-page-link:focus-visible { background:var(--gold2); transform:translateY(-1px); }
+.exam-page-note { margin-top:.7rem; color:rgba(255,255,255,.72); font-size:.78rem; line-height:1.6; }
 .exam-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:2rem; }
 .exam-upcoming { margin-top:2rem; padding:1.5rem; border:1px solid rgba(141,180,198,.28); background:rgba(111,157,179,.07); }
 .exam-upcoming-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; }
@@ -399,7 +397,10 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .exam-upcoming-groups li::before { position:absolute; left:0; color:var(--gold2); content:'•'; }
 @media(max-width:600px){
   .exam-upcoming-heading { flex-direction:column; }
-  .exam-upcoming-groups { grid-template-columns:minmax(0,1fr); }
+  .exam-upcoming-groups { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+  .exam-upcoming { padding:1rem; }
+  .exam-upcoming-groups li { font-size:.76rem; }
+  .exam-panel { padding:1.25rem; }
 }
 .exam-col h4 { font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:#fff; margin-bottom:.9rem; }
 .exam-col ul { list-style:none; }
@@ -428,10 +429,16 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 ═══════════════════════════════════════════════ */
 #admissions { background:var(--cream); }
 .admissions-layout { display:grid; grid-template-columns:1.1fr 1fr; gap:5rem; align-items:start; }
-.admissions-fees { margin:0 auto 2rem; max-width:900px; padding:1.5rem; border:1px solid #b7cbd5; border-left:4px solid #3e7188; border-radius:4px; background:#e4edf1; box-shadow:0 6px 20px rgba(23,50,74,.07); }
-.admissions-fees h3 { color:#17324a; font-size:1.12rem; margin-bottom:.65rem; }
-.admissions-fees p { color:#314d5b; font-size:.9rem; line-height:1.75; margin:.4rem 0; }
-.admissions-fees strong { color:#17324a; }
+.admissions-fees { margin:0 auto 2rem; max-width:900px; padding:1.5rem; border:1px solid var(--mist); border-left:4px solid var(--gold); border-radius:8px; background:var(--white); color:var(--mid); box-shadow:0 8px 26px rgba(23,50,74,.08); }
+.admissions-fees h3 { color:var(--navy); font-size:1.12rem; margin-bottom:.85rem; }
+.admissions-fees p { color:var(--mid); font-size:.9rem; line-height:1.75; margin:.4rem 0; }
+.admissions-fees strong { color:var(--navy); }
+.admissions-fees-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem; margin-bottom:.8rem; }
+.admissions-fee-item { display:flex; flex-direction:column; gap:.35rem; padding:1rem; border:1px solid var(--mist); border-radius:6px; background:var(--cream); }
+.admissions-fee-label { color:var(--mid); font-size:.68rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+.admissions-fee-item strong { color:var(--navy); font-size:1.2rem; }
+.admissions-fee-item small { color:var(--mid); font-size:.76rem; line-height:1.5; }
+@media(max-width:600px){ .admissions-fees { padding:1rem; } .admissions-fees-grid { gap:.6rem; } .admissions-fee-item { padding:.8rem; } .admissions-fee-item strong { font-size:1rem; } }
 .adm-age-cards { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-bottom:2.5rem; }
 .age-card { padding:1.6rem; border:1px solid var(--mist); background:var(--white); transition:border-color .3s, box-shadow .3s; }
 .age-card:hover { border-color:var(--gold); box-shadow:0 6px 24px rgba(111,157,179,.12); }
@@ -472,8 +479,8 @@ body.home-page #upcoming-events .container { position:relative; z-index:1; }
 .browse-events-link { margin-left:auto; padding:.7rem 0 .7rem 1rem; border-left:1px solid rgba(220,233,240,.24); color:#d5e5ec; font-size:.78rem; font-weight:700; white-space:nowrap; }
 .browse-events-link:hover { color:#fff; }
 .upcoming-events-track { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#718796 transparent; padding:0 0 .8rem; }
-body.home-page #upcoming-events .upcoming-event-card { flex:0 0 min(100%,960px); min-height:330px; display:grid; grid-template-areas:"image date" "image title" "image description" "image venue"; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows:auto auto 1fr auto; overflow:hidden; border:1px solid rgba(220,233,240,.16); border-radius:18px; background:linear-gradient(135deg,#233746,#1b2b38); box-shadow:0 24px 60px rgba(0,0,0,.2); color:#edf3f6; scroll-snap-align:start; }
-.upcoming-event-image { grid-area:image; width:100%; height:100%; min-height:330px; object-fit:cover; background:#263744; }
+body.home-page #upcoming-events .upcoming-event-card { flex:0 0 min(100%,960px); min-height:380px; display:grid; grid-template-areas:"image date" "image title" "image description" "image venue"; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows:auto auto 1fr auto; overflow:hidden; border:1px solid rgba(220,233,240,.16); border-radius:18px; background:linear-gradient(135deg,#233746,#1b2b38); box-shadow:0 24px 60px rgba(0,0,0,.2); color:#edf3f6; scroll-snap-align:start; }
+.upcoming-event-image { grid-area:image; width:100%; height:100%; min-height:380px; object-fit:cover; background:#263744; }
 .upcoming-event-date { grid-area:date; align-self:end; margin:2rem 2rem .9rem; color:#b8d5e1; font-size:.7rem; font-weight:700; letter-spacing:.12em; line-height:1.5; text-transform:uppercase; }
 .upcoming-event-title { grid-area:title; margin:0 2rem .75rem; color:#f6f8fa; font-family:var(--ff-display); font-size:clamp(1.35rem,2.5vw,2rem); line-height:1.16; }
 .upcoming-event-description { grid-area:description; margin:0 2rem .75rem; color:#c6d2d9; font-size:.9rem; line-height:1.6; }
@@ -482,10 +489,20 @@ body.home-page #upcoming-events .upcoming-event-card { flex:0 0 min(100%,960px);
 .past-events-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.25rem; }
 .events-controls[hidden], .upcoming-events-track[hidden], .past-events-grid[hidden] { display:none; }
 body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; flex-direction:column; overflow:hidden; border:1px solid rgba(220,233,240,.15); border-radius:14px; background:#1b2b38; box-shadow:0 12px 30px rgba(0,0,0,.16); color:#edf3f6; }
-.past-event-image { width:100%; aspect-ratio:16 / 10; object-fit:cover; background:#263744; }
+.past-event-image-button { display:block; width:100%; overflow:hidden; padding:0; border:0; background:transparent; cursor:zoom-in; }
+.past-event-image-button:focus-visible { outline:3px solid var(--gold); outline-offset:-3px; }
+.past-event-image { width:100%; aspect-ratio:4 / 3; object-fit:cover; background:#263744; }
+.past-event-image-button:hover .past-event-image { filter:brightness(.9); }
 .past-event-date { margin:.9rem 1rem .4rem; color:#b8d5e1; font-size:.65rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
 .past-event-title { margin:0 1rem 1rem; color:#f3f6f8; font-family:var(--ff-display); font-size:1rem; line-height:1.35; }
 .past-events-empty { grid-column:1 / -1; padding:2rem 1.5rem; border:1px solid rgba(220,233,240,.16); border-radius:14px; background:rgba(255,255,255,.04); color:#d0dce2; font-size:.92rem; text-align:center; }
+.past-event-image-dialog { width:fit-content; max-width:calc(100vw - 2rem); max-height:calc(100vh - 2rem); margin:auto; padding:1rem; border:1px solid rgba(255,255,255,.24); border-radius:12px; background:#101820; color:#fff; box-shadow:0 24px 80px rgba(0,0,0,.5); }
+.past-event-image-dialog::backdrop { background:rgba(3,8,13,.86); backdrop-filter:blur(3px); }
+.past-event-image-dialog-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:.8rem; }
+.past-event-image-caption { color:#fff; font-size:.9rem; font-weight:700; line-height:1.4; }
+.past-event-image-close { padding:.55rem .8rem; border:1px solid rgba(255,255,255,.4); border-radius:4px; background:transparent; color:#fff; font-size:.72rem; font-weight:700; cursor:pointer; }
+.past-event-image-close:hover, .past-event-image-close:focus-visible { background:#fff; color:#101820; }
+.past-event-image-full { display:block; width:auto; height:auto; max-width:calc(100vw - 4rem); max-height:calc(100vh - 6rem); margin:0 auto; object-fit:contain; }
 @media(max-width:650px){
   body.home-page #upcoming-events { padding-top:3.75rem; padding-bottom:3.75rem; }
   .upcoming-events-heading { grid-template-columns:minmax(0,1fr); align-items:start; gap:.55rem; }
@@ -495,7 +512,7 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
   .events-city-select { flex:1 1 100%; max-width:none; }
   .browse-events-link { flex:1 0 100%; margin:0; padding:.75rem 0 0; border-left:0; border-top:1px solid rgba(220,233,240,.2); }
   body.home-page #upcoming-events .upcoming-event-card { flex-basis:100%; grid-template-areas:"image" "date" "title" "description" "venue"; grid-template-columns:minmax(0,1fr); grid-template-rows:auto; }
-  .upcoming-event-image { height:220px; min-height:0; }
+  .upcoming-event-image { height:260px; min-height:0; }
   .upcoming-event-date { margin:1.25rem 1.25rem .7rem; }
   .upcoming-event-title { margin:0 1.25rem .65rem; font-size:1.45rem; }
   .upcoming-event-description { margin:0 1.25rem .65rem; }
@@ -562,7 +579,7 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
    STUDENT LIFE / GALLERY
 ═══════════════════════════════════════════════ */
 #student-life { background:var(--cream); }
-.slideshow-wrap { position:relative; width:100%; height:480px; overflow:hidden; }
+.slideshow-wrap { position:relative; width:100%; height:clamp(520px,45vw,680px); overflow:hidden; }
 .slideshow-wrap img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity 1s; }
 .slideshow-wrap img.active { opacity:1; }
 .play-pause-btn { position:absolute; top:12px; right:12px; z-index:10; background:var(--navy); color:#fff; border:none; width:56px; height:56px; font-size:1.1rem; cursor:pointer; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 20px 42px rgba(10,24,56,.35); transition:transform .2s ease, background .25s ease, box-shadow .25s ease; }
@@ -579,15 +596,15 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
 .open-orchestra-intro { display:grid; grid-template-columns:1.1fr .9fr; gap:3rem; align-items:center; margin-bottom:4rem; }
 .open-orchestra-intro p, .open-orchestra-section p { font-size:.95rem; line-height:1.9; color:var(--mid); margin-bottom:1rem; }
 .open-orchestra-intro p:last-child, .open-orchestra-section p:last-child { margin-bottom:0; }
-.open-orchestra-image { width:100%; aspect-ratio:4/3; object-fit:cover; }
+.open-orchestra-image { width:100%; height:clamp(360px,35vw,520px); object-fit:cover; }
 .leadership-section { background:var(--off); }
 .leadership-heading { max-width:760px; margin-bottom:1.5rem; }
 .leadership-intro { max-width:760px; margin-bottom:2rem; color:var(--mid); font-size:.92rem; line-height:1.8; }
 .leadership-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
-.leadership-card { background:var(--white); border:1px solid var(--mist); min-width:0; }
+.leadership-card { background:var(--white); border:1px solid var(--mist); border-radius:14px; box-shadow:0 10px 28px rgba(12,24,41,.08); min-width:0; overflow:hidden; }
 .leadership-card-advisor { grid-column:2; }
-.leadership-card img { display:block; width:100%; height:230px; object-fit:cover; object-position:center 20%; }
-.leadership-photo-placeholder { width:100%; height:230px; background:var(--mist); }
+.leadership-card img { display:block; width:min(72%,260px); height:auto; aspect-ratio:1; margin:1.5rem auto .5rem; border:4px solid var(--white); border-radius:50%; object-fit:cover; object-position:center 20%; box-shadow:0 8px 22px rgba(12,24,41,.2); }
+.leadership-photo-placeholder { width:min(72%,260px); height:auto; aspect-ratio:1; margin:1.5rem auto .5rem; overflow:hidden; border:4px solid var(--white); border-radius:50%; background:var(--mist); box-shadow:0 8px 22px rgba(12,24,41,.2); }
 .leadership-photo-placeholder svg { display:block; width:100%; height:100%; }
 .leadership-card-copy { padding:1.35rem 1.4rem 1.5rem; }
 .leadership-card h3 { font-family:var(--ff-display); font-size:1.15rem; color:var(--navy); margin-bottom:.3rem; }
@@ -602,11 +619,11 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
 .orchestra-steps { list-style:none; counter-reset:orchestra-step; margin-top:1.4rem; }
 .orchestra-steps li { counter-increment:orchestra-step; display:grid; grid-template-columns:2.4rem 1fr; gap:.8rem; padding:1rem 0; border-top:1px solid var(--mist); color:var(--mid); font-size:.9rem; line-height:1.7; }
 .orchestra-steps li::before { content:"0" counter(orchestra-step); color:var(--orange); font-weight:700; }
-.open-orchestra-payment { border-left:3px solid var(--orange); padding:1rem 1.2rem; background:rgba(255,255,255,.55); }
+.open-orchestra-payment { border-left:3px solid var(--orange); padding:1rem 1.2rem; background:var(--white); color:var(--text) !important; }
 .open-orchestra-commitment { padding:2rem 0 0; border-top:1px solid var(--mist); font-family:var(--ff-display); color:var(--navy) !important; font-size:1.08rem !important; }
 .gal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; }
 .gal-item { overflow:hidden; position:relative; }
-.gal-item img { width:100%; height:210px; object-fit:cover; transition:transform .5s var(--ease); }
+.gal-item img { width:100%; height:clamp(260px,28vw,380px); object-fit:cover; transition:transform .5s var(--ease); }
 .gal-item:hover img { transform:scale(1.07); }
 .gal-item .gal-over { position:absolute; inset:0; background:rgba(8,12,20,.65); opacity:0; display:flex; align-items:center; justify-content:center; transition:opacity .35s; }
 .gal-item:hover .gal-over { opacity:1; }
@@ -616,8 +633,8 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
    PARTNERSHIPS & DONATIONS
 ═══════════════════════════════════════════════ */
 #partnership-donation { background:var(--cream); }
-.partnership-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin-top:3rem; }
-.partnership-card { background:var(--white); padding:2rem; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,.08); transition:transform .3s, box-shadow .3s; }
+.partnership-grid { display:grid; width:100%; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin:3rem 0 0; }
+.partnership-card { display:flex; min-width:0; flex-direction:column; background:var(--white); padding:2rem; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,.08); transition:transform .3s, box-shadow .3s; }
 .partnership-card:hover { transform:translateY(-4px); box-shadow:0 8px 32px rgba(0,0,0,.12); }
 .partnership-card .pc-icon { font-size:3rem; text-align:center; margin-bottom:1rem; }
 .partnership-card h3 { font-family:var(--ff-display); font-size:1.25rem; color:var(--navy); margin-bottom:.5rem; }
@@ -625,6 +642,9 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
 .partnership-card ul { list-style:none; padding:0; margin:0 0 1.5rem; }
 .partnership-card ul li { padding:.25rem 0; color:var(--text); font-size:.9rem; }
 .partnership-card ul li:before { content:"✓ "; color:var(--navy); font-weight:bold; }
+.partnership-card > .btn { align-self:flex-start; margin-top:auto; }
+@media(max-width:1100px){ .partnership-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:560px){ .partnership-grid { grid-template-columns:minmax(0,1fr); } }
 
 /* ═══════════════════════════════════════════════
    TESTIMONIALS
@@ -737,11 +757,13 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
 /* ═══════════════════════════════════════════════
    FOOTER
 ═══════════════════════════════════════════════ */
-.footer-intro-band { background:#eaf1f4; padding:34px 5%; color:var(--navy); }
-.footer-intro-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(160px,230px) minmax(0,1fr) minmax(210px,.8fr); align-items:center; gap:2rem; }
+.footer-intro-band { background:#fff2e4; padding:32px 5%; color:var(--navy); }
+.footer-intro-inner { width:100%; max-width:1400px; margin:0 auto; display:grid; grid-template-columns:minmax(140px,190px) minmax(0,1.4fr) minmax(230px,.8fr); align-items:center; gap:2rem; }
 .footer-logo-panel { min-height:148px; display:flex; align-items:center; justify-content:center; padding:1rem; }
-.footer-logo-panel img { width:140px; height:140px; object-fit:contain; filter:brightness(0) invert(1); }
-.footer-intro-copy { max-width:590px; }
+.footer-logo-panel img { width:140px; height:140px; object-fit:contain; filter:brightness(0); }
+.footer-intro-copy { max-width:720px; }
+.footer-partner-logos { display:flex; align-items:center; gap:clamp(1rem,2vw,2rem); margin-bottom:1rem; }
+.footer-partner-logos img { width:auto; max-width:clamp(72px,8vw,120px); max-height:34px; object-fit:contain; filter:grayscale(1); opacity:.82; }
 .footer-intro-copy h2 { margin-bottom:.55rem; color:var(--navy); font-family:var(--ff-display); font-size:clamp(1.2rem,2vw,1.65rem); }
 .footer-intro-copy p { color:#3e4855; font-size:.9rem; line-height:1.75; }
 .footer-intro-action { padding-left:1.5rem; border-left:1px solid rgba(12,24,41,.45); }
@@ -750,12 +772,7 @@ body.home-page #upcoming-events .past-event-card { min-width:0; display:flex; fl
 .footer-intro-action a { color:var(--navy); font-size:.82rem; font-weight:700; }
 .footer-intro-action a:hover { color:var(--navy); }
 footer { background:#050505; padding:48px 5% 76px; color:#fff; }
-.footer-grid { display:grid; grid-template-columns:1.45fr repeat(2,minmax(130px,1fr)) minmax(180px,1fr); gap:2.4rem; margin-bottom:2.5rem; }
-.footer-brand-logo { display:inline-flex; align-items:center; margin-bottom:1rem; }
-.footer-brand-logo img { width:auto; max-width:180px; max-height:72px; object-fit:contain; }
-.footer-brand .fb-logo { margin-bottom:.4rem; color:#fff; font-family:var(--ff-display); font-size:1.4rem; }
-.footer-brand .fb-sub { margin-bottom:1rem; color:rgba(255,255,255,.72); font-family:var(--ff-display); font-size:.85rem; font-style:italic; }
-.footer-brand p { margin-bottom:1rem; color:rgba(255,255,255,.82); font-size:.82rem; line-height:1.8; }
+.footer-grid { display:grid; grid-template-columns:repeat(3,minmax(120px,1fr)) minmax(260px,1.4fr); gap:clamp(1.5rem,3vw,2.4rem); margin-bottom:2.5rem; }
 .footer-col h3, .footer-col h4 { margin-bottom:1rem; color:#fff; font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
 .footer-col ul { list-style:none; }
 .footer-col ul li { margin-bottom:.58rem; }
@@ -764,15 +781,13 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
 .footer-contact { padding-left:1.6rem; border-left:1px solid rgba(255,255,255,.25); }
 .footer-contact h2 { margin-bottom:.55rem; color:#fff; font-family:var(--ff-display); font-size:1.3rem; }
 .footer-contact > p { max-width:440px; margin-bottom:1.2rem; color:rgba(255,255,255,.82); font-size:.88rem; line-height:1.7; }
-.footer-contact-list { list-style:none; margin-bottom:1.2rem; }
-.footer-contact-list li { margin-bottom:.48rem; color:rgba(255,255,255,.82); font-size:.82rem; line-height:1.55; overflow-wrap:anywhere; }
-.footer-contact-list a { color:inherit; }
-.footer-contact-heading { margin-top:1.2rem; }
+.footer-update-link { display:inline-flex; align-items:center; gap:.55rem; margin:.1rem 0 .45rem; padding:.7rem 1rem; border-radius:999px; background:var(--gold); color:var(--navy); font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; transition:background .2s, transform .2s; }
+.footer-update-link:hover { background:var(--gold2); color:var(--navy); transform:translateY(-1px); }
+.footer-contact > .footer-contact-location { margin:.25rem 0 0; color:rgba(255,255,255,.62); font-size:.72rem; }
 .footer-social { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:1rem; }
 .footer-social a { display:flex; align-items:center; justify-content:center; min-width:36px; height:36px; padding:0 .55rem; border:1px solid rgba(255,255,255,.7); border-radius:50%; color:#fff; font-size:.68rem; font-weight:700; transition:all .2s; }
 .footer-social a:hover { border-color:#fff; color:#fff; }
 .footer-social a svg { width:14px; height:14px; fill:currentColor; }
-.footer-brand > .footer-social { display:none; }
 .footer-bottom { border-top:1px solid rgba(255,255,255,.28); padding-top:1.2rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
 .footer-bottom p { color:rgba(255,255,255,.82); font-size:.74rem; line-height:1.6; }
 .footer-bottom .ft-links { display:flex; flex-wrap:wrap; gap:1.2rem; }
@@ -790,34 +805,23 @@ footer { background:#050505; padding:48px 5% 76px; color:#fff; }
   .footer-intro-inner { grid-template-columns:minmax(0,1fr); gap:1.2rem; }
   .footer-logo-panel { grid-row:auto; justify-content:center; min-height:104px; }
   .footer-logo-panel img { width:104px; height:104px; }
+  .footer-partner-logos { justify-content:center; flex-wrap:wrap; }
   .footer-intro-copy, .footer-intro-action { text-align:center; }
   footer { padding:36px 6% 96px; }
   .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 1rem; }
   .footer-contact { grid-column:1 / -1; padding:1.4rem 0 0; border:0; border-top:1px solid rgba(255,255,255,.25); }
-  .footer-brand-logo img { max-width:145px; max-height:60px; }
   .footer-bottom { align-items:flex-start; }
   .footer-bottom .ft-links { gap:.85rem 1rem; }
 }
 @media(max-width:360px){ .footer-grid { grid-template-columns:minmax(0,1fr); } }
 
-/* ═══════════════════════════════════════════════
-   STICKY MOBILE CTA
-═══════════════════════════════════════════════ */
-.sticky-cta { display:none; position:fixed; bottom:0; left:0; right:0; z-index:198; background:var(--navy); border-top:1px solid rgba(111,157,179,.2); padding:7px 5% max(7px, env(safe-area-inset-bottom)); gap:.6rem; align-items:center; justify-content:center; }
-@media(max-width:600px){
-  .sticky-cta { display:flex; }
-  .sticky-cta .btn { flex:1; max-width:170px; min-height:36px; justify-content:center; padding:8px 12px; border:1px solid #fff; border-radius:999px; font-size:.6rem; letter-spacing:.08em; }
-  .sticky-cta .btn-gold { background:#fff; color:var(--navy); }
-  .sticky-cta .btn-outline-gold { background:transparent; color:#fff; }
-}
-
 /* Open orchestra mobile layout */
-@media(max-width:800px){ .open-orchestra-intro, .open-orchestra-details { grid-template-columns:1fr; gap:1.5rem; } .open-orchestra-image { max-height:360px; } .leadership-grid { grid-template-columns:1fr; } .leadership-card, .leadership-card-advisor { display:block; grid-column:auto; } .leadership-card img { height:230px; object-position:center 16%; } }
+@media(max-width:800px){ .open-orchestra-intro, .open-orchestra-details { grid-template-columns:1fr; gap:1.5rem; } .open-orchestra-image { height:clamp(360px,90vw,520px); } .leadership-grid { grid-template-columns:1fr; } .leadership-card, .leadership-card-advisor { display:block; grid-column:auto; } .leadership-card img { height:auto; object-position:center 16%; } }
 @media(max-width:600px){ .orchestra-requirements { grid-template-columns:1fr; } }
 @media(max-width:600px){ .orchestra-section-title { font-size:1.2rem; } }
 
 /* Student life slideshow mobile */
-@media(max-width:600px){ .slideshow-wrap { height:300px; } .slideshow-wrap img { object-fit:contain; } }
+@media(max-width:600px){ .slideshow-wrap { height:clamp(340px,90vw,420px); } .slideshow-wrap img { object-fit:cover; } }
 
 /* General mobile sizes */
 @media(max-width:600px){ .section-title { font-size:2rem; } .btn { padding:12px 28px; font-size:.7rem; } }
@@ -834,12 +838,44 @@ body.home-page {
 }
 
 @media (prefers-color-scheme: light) {
+  body.home-page {
+    --cream: #f1f2f2;
+    --off: #e5e7e8;
+    --mist: #cdd2d3;
+    --orange: #985427;
+    --text: #28343c;
+    --mid: #52616a;
+    --light: #68757d;
+  }
+
+  body.home-page #topbar .nav-brand img { filter:brightness(0); }
+  body.home-page #topbar .nav-brand-name { color:#172a3a; }
+
+  body.home-page #monthly-announcement,
+  body.home-page #programs,
+  body.home-page #approach,
+  body.home-page #booking,
+  body.home-page #videos {
+    background: var(--cream);
+  }
+
+  body.home-page #events,
+  body.home-page #why,
+  body.home-page #open-orchestra,
+  body.home-page #leadership,
+  body.home-page #testimonials {
+    background: var(--off);
+  }
+
+  body.home-page > section[id]:not(#home) {
+    border-top: 1px solid #d9ddde;
+  }
+
   body.home-page #programs,
   body.home-page #events,
   body.home-page #approach,
   body.home-page #booking {
     color: #23313b;
-    background: #fff;
   }
 
   body.home-page #programs .section-title,
@@ -873,14 +909,20 @@ body.home-page {
     color: #435864;
   }
 
+  body.home-page .prog-tab.active {
+    border-color: #6f9db3;
+    background: #eaf2f5;
+    color: #172a3a;
+  }
+
   body.home-page .prog-tab:hover {
     border-color: #6f9db3;
     color: #172a3a;
   }
 
-  body.home-page .prog-tab.active {
-    border-color: #6f9db3;
-    background: #fff;
+  body.home-page .prog-tab:not(.active):hover,
+  body.home-page .prog-tab:not(.active):focus-visible {
+    background: #f0f5f7;
     color: #172a3a;
   }
 
@@ -888,7 +930,8 @@ body.home-page {
   body.home-page .perf-grid,
   body.home-page .events-grid,
   body.home-page .approach-grid {
-    background: #fff;
+    gap: 1rem;
+    background: transparent;
   }
 
   body.home-page .prog-card,
@@ -896,6 +939,9 @@ body.home-page {
   body.home-page .event-card,
   body.home-page .approach-item {
     background: #fff;
+    border: 1px solid #d3d8d9;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(27, 39, 45, .08);
   }
 
   body.home-page .prog-card:hover,
@@ -942,6 +988,11 @@ body.home-page {
     color: #38586a;
   }
 
+  body.home-page .approach-item .ap-num {
+    color: #765a42;
+    opacity: .7;
+  }
+
   body.home-page .exam-panel {
     border-color: #c9d8df;
     background: #fff;
@@ -983,10 +1034,23 @@ body.home-page {
   body.home-page .booking-strip {
     border-color: #c5d6de;
     background: #fff;
+    box-shadow: 0 8px 24px rgba(27, 39, 45, .08);
   }
 
   body.home-page .booking-strip p {
     color: #405663;
+  }
+
+  body.home-page #booking .btn-outline-gold,
+  body.home-page .booking-strip .btn-outline-gold {
+    border-color: #6f9db3;
+    color: #31596d;
+  }
+
+  body.home-page #booking .btn-outline-gold:hover,
+  body.home-page .booking-strip .btn-outline-gold:hover {
+    background: #eaf2f5;
+    color: #172a3a;
   }
 
   body.home-page #booking {
@@ -1092,7 +1156,7 @@ body.home-page {
 
   body.home-page #upcoming-events {
     color: #23313b;
-    background: #fff;
+    background: var(--off);
   }
 
   body.home-page #upcoming-events .upcoming-events-heading h2 {
@@ -1175,8 +1239,67 @@ body.home-page {
     background: #fff;
   }
 
-  body.home-page > section[id]:not(#home) {
-    background: #fff !important;
+  body.home-page .why-item {
+    padding: 1.35rem;
+    border: 1px solid #d3d8d9;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(27, 39, 45, .06);
+  }
+
+  body.home-page .video-container {
+    border: 1px solid #d3d8d9;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 10px 28px rgba(27, 39, 45, .08);
+  }
+
+  body.home-page .leadership-card {
+    border-color: #d3d8d9;
+    background: #fff;
+    box-shadow: 0 14px 34px rgba(27, 39, 45, .1);
+  }
+
+  body.home-page .footer-intro-band {
+    padding: 32px 5%;
+    border-top: 1px solid #e8d7c3;
+    border-bottom: 1px solid #e8d7c3;
+    background: #fff2e4;
+    color: #172a3a;
+  }
+
+  body.home-page .footer-intro-inner {
+    gap: 1.5rem;
+  }
+
+  body.home-page .footer-intro-copy h2,
+  body.home-page .footer-intro-action h3,
+  body.home-page .footer-intro-action a {
+    color: #172a3a;
+  }
+
+  body.home-page .footer-intro-copy p,
+  body.home-page .footer-intro-action p {
+    color: #28343c;
+  }
+
+  body.home-page .footer-intro-action {
+    border-color: rgba(23, 42, 58, .38);
+  }
+
+  body.home-page .footer-intro-action a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  body.home-page .footer-intro-band .footer-logo-panel img {
+    filter: brightness(0);
+  }
+
+  body.home-page #videos .video-container img,
+  body.home-page #videos .video-container video {
+    height: auto;
+    object-fit: contain;
   }
 
   body.home-page #topbar,
@@ -1258,6 +1381,13 @@ body.home-page {
     color: #fff;
   }
 }
+
+@media (prefers-color-scheme: light) {
+  body.home-page .footer-logo-panel img {
+    filter: brightness(0);
+  }
+}
+
 </style>
 <link rel="stylesheet" href="site-editorial.css">
 </head>
@@ -1294,7 +1424,8 @@ body.home-page {
   <div class="top-row">
     <div class="nav-brand-group">
       <a class="nav-brand" href="#home" aria-label="Lilongwe School of Music home">
-        <picture><source media="(prefers-color-scheme: light)" srcset="Images/Logos/LSM Logos/LSM Logo blue.png"><img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music"></picture>
+        <img src="Monograms/LSM%20Monogram%20white.png" alt="" aria-hidden="true">
+        <span class="nav-brand-name">Lilongwe School<br>of Music</span>
       </a>
     </div>
     <div class="top-actions">
@@ -1329,6 +1460,7 @@ body.home-page {
     <li><a href="#about">About</a></li>
     <li><a href="#leadership">Leadership</a></li>
     <li><a href="#programs">Programs</a></li>
+    <li><a href="exams.html">Exams &amp; Fees</a></li>
     <li><a href="#admissions">Admissions</a></li>
     <li><a href="#upcoming-events">Events</a></li>
     <li><a href="#gallery">Gallery</a></li>
@@ -1343,6 +1475,7 @@ body.home-page {
   <a href="#about" onclick="closeMobileNav()">About LSM</a>
   <a href="#leadership" onclick="closeMobileNav()">Leadership</a>
   <a href="#programs" onclick="closeMobileNav()">Curriculum</a>
+  <a href="exams.html" onclick="closeMobileNav()">Exams &amp; Fees</a>
   <a href="#admissions" onclick="closeMobileNav()">Admissions</a>
   <a href="#upcoming-events" onclick="closeMobileNav()">Events</a>
   <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
@@ -1371,8 +1504,10 @@ body.home-page {
 
 <!-- ═══════ HERO ═══════ -->
 <section id="home">
-  <div class="hero-bg"></div>
-  <div class="hero-overlay"></div>
+  <div class="hero-photo-slideshow" aria-hidden="true">
+    <div class="hero-photo-slide is-active" style="--hero-slide-image:url('Images%202/Slideshow/01-orchestra-silhouette.jpg')"></div>
+    <div class="hero-photo-slide"></div>
+  </div>
   <div class="hero-grain"></div>
   <div class="hero-deco"></div>
   <div class="hero-deco hero-deco-left"></div>
@@ -1641,32 +1776,10 @@ body.home-page {
           </div>
         </div>
         <div class="exam-notice">
-          <strong>Important:</strong> A pass in Grade 5 Music Theory is compulsory for candidates wishing to progress to Grades 6–8 Practical Examinations.
+          <strong>Entry requirements:</strong> Theory prerequisites and progression rules vary by exam board, grade and route. Check the current syllabus; LSM will confirm any prerequisites before exam entry.
         </div>
-        <button class="exam-info-trigger" type="button" onclick="document.getElementById('examInfoDialog').showModal()">View exam fees and entry information</button>
-        <dialog class="exam-info-dialog" id="examInfoDialog" aria-labelledby="exam-info-title">
-          <div class="exam-info-content">
-            <h2 id="exam-info-title">International music examinations</h2>
-            <p>Lilongwe School of Music can help students arrange examination registration and payment for ABRSM, London College of Music Examinations (LCME) and Trinity College London. Theory and performance exam entry is separate from lessons and coaching.</p>
-            <h3>Indicative theory examination fees</h3>
-            <p>These are estimated Malawi kwacha conversions for theory exams. Fees can change with exchange rates and examination-board charges.</p>
-            <div class="exam-fee-table-wrap">
-              <table class="exam-fee-table">
-                <thead><tr><th>Grade</th><th>ABRSM</th><th>LCME</th><th>Trinity</th></tr></thead>
-                <tbody>
-                  <tr><th>1</th><td>K488,000</td><td>K392,000</td><td>K336,000</td></tr>
-                  <tr><th>2</th><td>K512,000</td><td>K432,000</td><td>K352,000</td></tr>
-                  <tr><th>3</th><td>K520,000</td><td>K440,000</td><td>K384,000</td></tr>
-                  <tr><th>4</th><td>K544,000</td><td>K448,000</td><td>K416,000</td></tr>
-                  <tr><th>5</th><td>K560,000</td><td>K504,000</td><td>K456,000</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <h3>Before booking</h3>
-            <p>Coaching is charged separately. ABRSM candidates complete three internal assessments before being recommended for the actual examination. Examination entry requirements and the final invoice, including LCME international entry charges, must be confirmed before payment.</p>
-            <form method="dialog"><button class="exam-info-close">Close</button></form>
-          </div>
-        </dialog>
+        <a class="exam-page-link" href="exams.html">Exam boards, fees &amp; entry guide <span aria-hidden="true">→</span></a>
+        <p class="exam-page-note">See provider standards, entry steps, official syllabus links and confirmed 2026–2027 charges on our examination guide.</p>
       </div>
       <div class="schedule-row reveal">
         <div style="flex-basis:100%;margin-bottom:.5rem;">
@@ -1756,7 +1869,17 @@ body.home-page {
     </div>
     <div class="admissions-fees">
       <h3>Lesson fees</h3>
-      <p><strong>Student registration:</strong> K20,000. <strong>Term tuition:</strong> K360,000 for eight classes per month, with a minimum of four classes per month.</p>
+      <div class="admissions-fees-grid">
+        <div class="admissions-fee-item">
+          <span class="admissions-fee-label">Student registration</span>
+          <strong>K20,000</strong>
+        </div>
+        <div class="admissions-fee-item">
+          <span class="admissions-fee-label">Term tuition</span>
+          <strong>K360,000</strong>
+          <small>Eight classes per month, with a minimum of four classes per month.</small>
+        </div>
+      </div>
       <p>Monthly payment arrangements are available. If you are interested, please contact us to enquire. For home lessons, tutor travel costs are charged separately and depend on your location.</p>
     </div>
     <div class="admissions-layout">
@@ -1831,6 +1954,16 @@ body.home-page {
     <div class="past-events-grid" id="past-events-panel" role="tabpanel" aria-labelledby="past-events-tab" aria-live="polite" hidden></div>
   </div>
 </section>
+
+<dialog class="past-event-image-dialog" id="past-event-image-dialog" aria-labelledby="past-event-image-caption">
+  <div class="past-event-image-dialog-header">
+    <h2 class="past-event-image-caption" id="past-event-image-caption">Past event photograph</h2>
+    <form method="dialog">
+      <button class="past-event-image-close" type="submit">Close</button>
+    </form>
+  </div>
+  <img class="past-event-image-full" id="past-event-image-full" alt="">
+</dialog>
 
 <!-- ═══════ EVENTS & PERFORMANCES ═══════ -->
 <section id="events" class="section">
@@ -2146,7 +2279,7 @@ body.home-page {
       </article>
       <article class="leadership-card leadership-card-advisor">
         <div class="leadership-photo-placeholder" role="img" aria-label="Illustrated profile placeholder for Mr. Sydney Chuka">
-          <svg viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <svg viewBox="0 0 360 230" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
             <rect width="360" height="230" fill="#e8e4d9"/>
             <circle cx="180" cy="112" r="77" fill="#f7f4ec"/>
             <path d="M91 230c7-39 34-63 68-72h42c34 9 61 33 68 72" fill="none" stroke="#122240" stroke-width="5" stroke-linecap="round"/>
@@ -2578,6 +2711,11 @@ body.home-page {
       <img src="Monograms/LSM Monogram (1).png" alt="Lilongwe School of Music monogram" loading="lazy" decoding="async">
     </div>
     <div class="footer-intro-copy">
+      <div class="footer-partner-logos" aria-label="LSM examination partners">
+        <img src="Images/Logos/Partiners%20Logos/ABRSM%20logo.webp" alt="ABRSM" loading="lazy" decoding="async">
+        <img src="Images/Logos/Partiners%20Logos/Trinity_Centre_75333_logo_purple.png" alt="Trinity College London" loading="lazy" decoding="async">
+        <img src="Images/Logos/Partiners%20Logos/LCME%20Logo.webp" alt="London College of Music Examinations" loading="lazy" decoding="async">
+      </div>
       <h2>Music education. Shared ambition. A global outlook.</h2>
       <p>Lilongwe School of Music brings together music education, performance and ensemble opportunities in Malawi.</p>
     </div>
@@ -2591,13 +2729,6 @@ body.home-page {
 <footer>
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="footer-brand-logo" href="#home" aria-label="Lilongwe School of Music home">
-          <img src="Images/Logos/LSM Logos/LSM Logo white.png" alt="Lilongwe School of Music" loading="lazy" decoding="async">
-        </a>
-        <div class="fb-sub">Performance Art Theatre · Orchestra · Music Education</div>
-        <p>Music education, performance and ensemble opportunities in Lilongwe, Malawi.</p>
-      </div>
       <div class="footer-col">
         <h3>Attend</h3>
         <ul>
@@ -2613,13 +2744,14 @@ body.home-page {
         <ul>
           <li><a href="#about">About LSM</a></li>
           <li><a href="#programs">Music programmes</a></li>
+          <li><a href="exams.html">Exam boards &amp; fees</a></li>
           <li><a href="#admissions">Admissions</a></li>
           <li><a href="#partners">Examination partners</a></li>
           <li><a href="#student-life">Student life</a></li>
           <li><a href="teachers.html">Our teachers</a></li>
         </ul>
       </div>
-      <div class="footer-col footer-contact">
+      <div class="footer-col">
         <h3>Get involved</h3>
         <ul>
           <li><a href="#open-orchestra">Join LSM Open Orchestra</a></li>
@@ -2627,10 +2759,12 @@ body.home-page {
           <li><a href="#partnership-donation">Partnerships &amp; donations</a></li>
           <li><a href="vacancies.html">Vacancies</a></li>
         </ul>
-        <h3 class="footer-contact-heading">Contact</h3>
-        <ul class="footer-contact-list">
-          <li>Lilongwe, Malawi</li>
-        </ul>
+      </div>
+      <aside class="footer-contact">
+        <h2>Be the first to know</h2>
+        <p>Follow LSM for concert, performance and enrolment updates.</p>
+        <a class="footer-update-link" href="mailto:lilongweschoolofmusic.lsm@yahoo.com?subject=LSM%20email%20updates">Request email updates <span aria-hidden="true">→</span></a>
+        <p class="footer-contact-location">Lilongwe, Malawi</p>
         <div class="footer-social" aria-label="LSM social media">
           <a href="https://www.instagram.com/lilongweschoolofmusic?igsh=MWI1bDZ4YjZrZm5rcw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -2642,7 +2776,7 @@ body.home-page {
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
           </a>
         </div>
-      </div>
+      </aside>
     </div>
     <div class="footer-bottom">
       <p>© 2026 Lilongwe School of Music (LSM). All rights reserved. · Lilongwe, Malawi</p>
@@ -2656,12 +2790,6 @@ body.home-page {
   </div>
 </footer>
 
-<!-- Sticky mobile CTA -->
-<div class="sticky-cta">
-  <a href="#admissions" class="btn btn-gold btn-sm">Apply Now</a>
-  <a href="#booking" class="btn btn-outline-gold btn-sm">Book Lessons</a>
-</div>
-
 <script>
 /* ════════════════════════════════════════════════
    FORMSPREE IDs — replace with your real IDs
@@ -2674,6 +2802,71 @@ var FORMSPREE = {
   gen:   'xaqaylpw',
   part:  'mkoknpzq'
 };
+
+/* ── HOMEPAGE BACKGROUND SLIDESHOW ── */
+(function() {
+  var slideshow = document.querySelector('.hero-photo-slideshow');
+  if (!slideshow || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+
+  var slides = slideshow.querySelectorAll('.hero-photo-slide');
+  var photos = [
+    'Images 2/Slideshow/01-orchestra-silhouette.jpg',
+    'Images 2/Slideshow/02-school-orchestra.jpg',
+    'Images 2/Slideshow/03-conductor-score.jpg',
+    'Images 2/Slideshow/04-conductor.jpg',
+    'Images 2/Slideshow/05-performance-night.jpg',
+    'Images 2/Slideshow/06-violin-rehearsal.jpg',
+    'Images 2/Slideshow/07-music-notes.jpg',
+    'Images 2/Slideshow/08-orchestra-hall.jpg',
+    'Images 2/Slideshow/09-orchestra-stage.jpg'
+  ];
+  var activeSlide = 0;
+  var nextPhoto = 1;
+
+  function showNextPhoto() {
+    if (document.hidden) {
+      window.setTimeout(showNextPhoto, 3000);
+      return;
+    }
+
+    var image = new Image();
+    var imageReady = false;
+    var intervalElapsed = false;
+    var finished = false;
+    var nextSlide = 1 - activeSlide;
+    var timer = window.setTimeout(function() {
+      intervalElapsed = true;
+      showWhenReady();
+    }, 3000);
+
+    function showWhenReady() {
+      if (!imageReady || !intervalElapsed || finished) return;
+      finished = true;
+      slides[nextSlide].style.setProperty('--hero-slide-image', 'url("' + photos[nextPhoto] + '")');
+      slides[nextSlide].classList.add('is-active');
+      slides[activeSlide].classList.remove('is-active');
+      activeSlide = nextSlide;
+      nextPhoto = (nextPhoto + 1) % photos.length;
+      showNextPhoto();
+    }
+
+    image.onload = function() {
+      imageReady = true;
+      showWhenReady();
+    };
+    image.onerror = function() {
+      if (finished) return;
+      finished = true;
+      window.clearTimeout(timer);
+      console.error('Unable to load homepage slideshow image: ' + photos[nextPhoto]);
+      nextPhoto = (nextPhoto + 1) % photos.length;
+      window.setTimeout(showNextPhoto, 3000);
+    };
+    image.src = photos[nextPhoto];
+  }
+
+  showNextPhoto();
+})();
 
 /* ── NAV ── */
 function toggleMobileNav() {
@@ -2691,11 +2884,15 @@ function closeMobileNav() {
   document.getElementById('mobilePanel').classList.remove('open');
   document.body.style.overflow = '';
 }
+var pastEventImageDialog = document.getElementById('past-event-image-dialog');
 window.addEventListener('scroll', function() {
   document.getElementById('topbar').classList.toggle('scrolled', window.scrollY > 50);
 });
 document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') closeMobileNav();
+  if (e.key === 'Escape') {
+    closeMobileNav();
+    if (pastEventImageDialog && pastEventImageDialog.open) pastEventImageDialog.close();
+  }
 });
 
 /* ── REVEAL ── */
@@ -2724,6 +2921,12 @@ var pastEvents = [
     imageAlt: 'LSM Open Orchestra performing on opening night'
   },
   {
+    dateLabel: '28 June 2025 · Kweza',
+    title: 'Classical Concert',
+    image: 'Images/Kweza%2028%20June%202025%20Concert.jpg',
+    imageAlt: 'LSM musicians performing at the Kweza classical concert on 28 June 2025'
+  },
+  {
     title: 'Collaboration with Chaminade Orchestra',
     image: 'Images/LSM With Chaminade Orchestra.jpg',
     imageAlt: 'LSM musicians performing with Chaminade Orchestra'
@@ -2746,6 +2949,8 @@ var eventsNext = document.getElementById('events-next');
 var upcomingEventsTab = document.getElementById('upcoming-events-tab');
 var pastEventsTab = document.getElementById('past-events-tab');
 var pastEventsPanel = document.getElementById('past-events-panel');
+var pastEventImageFull = document.getElementById('past-event-image-full');
+var pastEventImageCaption = document.getElementById('past-event-image-caption');
 var eventsControls = document.querySelector('.events-controls');
 var eventsTitle = document.getElementById('upcoming-events-title');
 
@@ -2765,12 +2970,24 @@ function renderPastEvents() {
     card.className = 'past-event-card';
 
     if (event.image) {
+      var imageButton = document.createElement('button');
+      imageButton.className = 'past-event-image-button';
+      imageButton.type = 'button';
+      imageButton.setAttribute('aria-label', 'View full-size photo: ' + event.title);
+
       var image = document.createElement('img');
       image.className = 'past-event-image';
       image.src = event.image;
       image.alt = event.imageAlt || '';
       image.loading = 'lazy';
-      card.appendChild(image);
+      imageButton.appendChild(image);
+      imageButton.addEventListener('click', function() {
+        pastEventImageFull.src = event.image;
+        pastEventImageFull.alt = event.imageAlt || event.title;
+        pastEventImageCaption.textContent = [event.title, event.dateLabel].filter(Boolean).join(' · ');
+        pastEventImageDialog.showModal();
+      });
+      card.appendChild(imageButton);
     }
 
     if (event.dateLabel) {

@@ -1,0 +1,351 @@
+.exam-guide-main {
+  max-width: 1400px;
+  padding-top: clamp(2rem, 5vw, 4rem);
+  padding-bottom: clamp(3rem, 7vw, 6rem);
+}
+
+.exam-page-intro {
+  margin: 0 0 1.5rem;
+  padding: clamp(1.5rem, 5vw, 3.25rem);
+  border: 1px solid var(--site-line);
+  border-radius: 18px;
+  background: var(--site-wash);
+}
+
+.exam-page-intro h1 {
+  max-width: 760px;
+  color: var(--site-ink);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.exam-page-intro > p:last-child {
+  max-width: 720px;
+  margin-top: 1rem;
+  color: var(--site-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.exam-guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin: 1.5rem 0 3.5rem;
+}
+
+.exam-guide-nav a {
+  padding: .65rem .9rem;
+  border: 1px solid var(--site-line);
+  border-radius: 999px;
+  color: var(--site-ink);
+  font-size: .73rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color .2s, background .2s;
+}
+
+.exam-guide-nav a:hover,
+.exam-guide-nav a:focus-visible {
+  border-color: var(--site-accent);
+  background: var(--site-wash);
+}
+
+.exam-guide-section {
+  margin: 0 0 clamp(3rem, 7vw, 5rem);
+  scroll-margin-top: 2rem;
+}
+
+.exam-guide-heading {
+  max-width: 760px;
+  margin-bottom: 1.5rem;
+}
+
+.exam-guide-kicker {
+  margin-bottom: .45rem;
+  color: var(--site-accent);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.exam-guide-heading h2,
+.exam-guide-contact h2 {
+  color: var(--site-ink);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.exam-guide-heading > p:last-child,
+.exam-guide-contact > div > p:last-child {
+  margin-top: .65rem;
+  color: var(--site-muted);
+  font-size: .9rem;
+  line-height: 1.75;
+}
+
+.exam-board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.exam-board-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(1.1rem, 2.5vw, 1.6rem);
+  border: 1px solid var(--site-line);
+  border-radius: 12px;
+  background: var(--site-paper);
+  box-shadow: 0 10px 28px rgba(20, 42, 55, .06);
+}
+
+.exam-board-mark {
+  color: var(--site-accent);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+
+.exam-board-name {
+  min-height: 2.5em;
+  margin-top: .3rem;
+  color: var(--site-muted);
+  font-size: .73rem;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.exam-board-card > p:not(.exam-board-name) {
+  flex: 1;
+  margin: 1rem 0;
+  color: var(--site-ink);
+  font-size: .84rem;
+  line-height: 1.75;
+}
+
+.exam-board-card a {
+  align-self: flex-start;
+  color: var(--site-accent);
+  font-size: .76rem;
+  font-weight: 700;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.exam-prerequisite-note {
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--site-accent);
+  background: var(--site-wash);
+  color: var(--site-muted);
+  font-size: .84rem;
+  line-height: 1.7;
+}
+
+.exam-prerequisite-note strong {
+  color: var(--site-ink);
+}
+
+.exam-entry-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.exam-entry-steps li {
+  min-width: 0;
+  padding: 1.15rem;
+  border: 1px solid var(--site-line);
+  border-radius: 10px;
+  background: var(--site-paper);
+}
+
+.exam-entry-steps li > span {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: .85rem;
+  border-radius: 50%;
+  background: var(--site-wash);
+  color: var(--site-accent);
+  font-size: .7rem;
+  font-weight: 800;
+}
+
+.exam-entry-steps h3 {
+  margin-bottom: .4rem;
+  color: var(--site-ink);
+  font-size: .9rem;
+}
+
+.exam-entry-steps p {
+  color: var(--site-muted);
+  font-size: .78rem;
+  line-height: 1.7;
+}
+
+.exam-fees-card {
+  overflow: hidden;
+  border: 1px solid var(--site-line);
+  border-radius: 12px;
+  background: var(--site-paper);
+  box-shadow: 0 12px 32px rgba(20, 42, 55, .07);
+}
+
+.exam-fees-table-wrap {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.exam-fees-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  color: var(--site-ink);
+  font-size: .86rem;
+  text-align: left;
+}
+
+.exam-fees-table caption {
+  padding: 1.1rem 1.25rem;
+  color: var(--site-ink);
+  font-size: .85rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.exam-fees-table th,
+.exam-fees-table td {
+  padding: .85rem 1.25rem;
+  border-top: 1px solid var(--site-line);
+  white-space: nowrap;
+}
+
+.exam-fees-table thead {
+  background: var(--site-wash);
+}
+
+.exam-fees-table thead th {
+  color: var(--site-ink);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.exam-fees-table tbody th {
+  color: var(--site-ink);
+  font-weight: 700;
+}
+
+.exam-fees-table tbody td {
+  color: var(--site-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.exam-fee-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.25rem;
+  border-top: 1px solid var(--site-line);
+  background: var(--site-wash);
+}
+
+.exam-fee-notes p {
+  color: var(--site-muted);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+
+.exam-fee-notes strong {
+  color: var(--site-ink);
+}
+
+.exam-guide-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1.4rem, 4vw, 2.25rem);
+  border-radius: 14px;
+  background: #172a3a;
+}
+
+.exam-guide-contact .exam-guide-kicker,
+.exam-guide-contact h2,
+.exam-guide-contact > div > p:last-child {
+  color: #f3f6f7;
+}
+
+.exam-guide-contact > div > p:last-child {
+  opacity: .78;
+}
+
+.exam-guide-contact > a {
+  flex: 0 0 auto;
+  padding: .8rem 1rem;
+  border: 1px solid #a6c9d8;
+  border-radius: 4px;
+  color: #f3f6f7;
+  font-size: .73rem;
+  font-weight: 800;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.exam-guide-contact > a:hover,
+.exam-guide-contact > a:focus-visible {
+  background: #a6c9d8;
+  color: #172027;
+}
+
+@media (prefers-color-scheme: dark) {
+  .exam-guide-contact {
+    background: #20282e;
+    border: 1px solid var(--site-line);
+  }
+}
+
+@media (max-width: 1000px) {
+  .exam-board-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-board-name {
+    min-height: 0;
+  }
+
+  .exam-entry-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .exam-entry-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .exam-guide-nav {
+    margin-bottom: 2.5rem;
+  }
+
+  .exam-entry-steps,
+  .exam-fee-notes {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-guide-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
