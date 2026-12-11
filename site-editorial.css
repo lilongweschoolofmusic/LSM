@@ -79,12 +79,23 @@ h1, h2, h3, h4 {
   align-items: center;
 }
 
-.site-global-brand img {
+.site-global-logo {
+  position: relative;
   display: block;
-  width: auto;
-  max-width: 178px;
-  max-height: 54px;
-  object-fit: contain;
+  flex: none;
+  width: 178px;
+  height: 56px;
+  overflow: hidden;
+}
+
+.site-global-logo img {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: translateY(-50%);
   filter: brightness(0);
 }
 
@@ -816,9 +827,9 @@ h1, h2, h3, h4 {
     padding: .65rem 0;
   }
 
-  .site-global-brand img {
-    max-width: 145px;
-    max-height: 46px;
+  .site-global-logo {
+    width: 145px;
+    height: 48px;
   }
 
   .site-global-nav {

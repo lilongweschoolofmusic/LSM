@@ -1,3 +1,27 @@
+body.exams-page {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+}
+
+.exams-page::before {
+  position: fixed;
+  z-index: -1;
+  inset: -20px;
+  background: url("Images%202/Music%20Notes%201.jpg") center / cover no-repeat;
+  content: "";
+  filter: blur(4px) brightness(.68) saturate(.75);
+  opacity: .2;
+  pointer-events: none;
+  transform: scale(1.03);
+  animation: exam-background-pulse 28s ease-in-out infinite alternate;
+}
+
+@keyframes exam-background-pulse {
+  from { transform: scale(1.03); }
+  to { transform: scale(1.09); }
+}
+
 .exam-guide-main {
   max-width: 1400px;
   padding-top: clamp(2rem, 5vw, 4rem);
@@ -347,5 +371,11 @@
   .exam-guide-contact {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exams-page::before {
+    animation: none;
   }
 }

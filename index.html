@@ -136,8 +136,8 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .top-row { display:flex; width:min(1400px,90%); align-items:center; justify-content:space-between; height:54px; margin:0 auto; padding:0; gap:1rem; }
 .nav-brand-group { display:flex; align-items:center; gap:.8rem; }
 .nav-brand { display:flex; align-items:center; gap:.55rem; cursor:pointer; }
-.nav-brand img { display:block; width:34px; height:42px; object-fit:contain; }
-.nav-brand-name { color:#fff; font-size:.58rem; font-weight:700; letter-spacing:.09em; line-height:1.25; text-transform:uppercase; }
+.nav-brand-logo { position:relative; display:block; flex:none; width:166px; height:50px; overflow:hidden; }
+.nav-brand-logo img { position:absolute; top:50%; left:0; display:block; width:100%; height:auto; transform:translateY(-50%); }
 .top-actions { display:flex; align-items:center; justify-content:flex-end; gap:clamp(.5rem,1.2vw,1rem); }
 .top-actions .nav-social { order:0; }
 .top-link { padding:.34rem .55rem; border:1px solid rgba(255,255,255,.35); border-radius:2px; color:#fff; font-size:.62rem; font-weight:700; letter-spacing:.045em; text-transform:uppercase; white-space:nowrap; }
@@ -202,13 +202,12 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 @media(max-width:600px){
   .top-row { gap:.4rem; }
   .top-actions { gap:.4rem; }
-  .nav-brand img { width:30px; height:38px; }
-  .nav-brand-name { font-size:.52rem; letter-spacing:.07em; }
+  .nav-brand-logo { width:140px; height:46px; }
   .nav-social { gap:.3rem; }
   .nav-social a { width:28px; height:28px; }
 }
 @media(max-width:360px){
-  .nav-brand img { width:27px; height:35px; }
+  .nav-brand-logo { width:122px; height:42px; }
   .nav-social { gap:.2rem; }
   .nav-social a { width:24px; height:24px; }
   .nav-social a svg { width:12px; height:12px; }
@@ -236,6 +235,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
 .hero-monogram { display:block; width:auto; height:clamp(72px,10vw,104px); margin:0 auto 1.2rem; object-fit:contain; filter:brightness(0) invert(1) drop-shadow(0 5px 18px rgba(255,255,255,.22)); animation:hero-monogram-float 7s ease-in-out infinite; }
 @keyframes hero-monogram-float { 0%,100% { transform:translateY(0) rotate(-1deg); } 50% { transform:translateY(-8px) rotate(1deg); } }
 .hero-title { font-family:var(--ff-body); font-size:clamp(2.8rem,5vw,3.6rem); font-weight:800; line-height:1.02; color:var(--white); margin:0 auto .9rem; letter-spacing:.01em; text-shadow:0 24px 48px rgba(0,0,0,.35); }
+.hero-title-mobile-break { display:none; }
 .hero-title em { font-style:italic; color:#fff; }
 .hero-tagline { margin:0 auto 1.25rem; color:#fff; font-size:.78rem; font-weight:600; letter-spacing:.18em; line-height:1.5; text-transform:uppercase; }
 .hero-subtitle { font-family:var(--ff-body); font-size:clamp(1.05rem,2vw,1.15rem); font-weight:500; line-height:1.35; color:rgba(255,255,255,.96); margin-bottom:1rem; letter-spacing:.01em; }
@@ -261,6 +261,7 @@ html.scrollbar-visible::-webkit-scrollbar-thumb { background:rgba(12,24,41,.55);
   .hero-content { padding:86px 20px 40px; }
   .hero-monogram { height:clamp(68px,19vw,84px); margin-bottom:1rem; }
   .hero-title { font-size:clamp(2.5rem,11vw,3.2rem); }
+  .hero-title-mobile-break { display:initial; }
   .hero-tagline { margin-bottom:1rem; font-size:.72rem; letter-spacing:.14em; }
   .hero-actions { gap:.7rem; }
   .hero-actions .btn { padding:13px 24px; font-size:.68rem; }
@@ -848,9 +849,6 @@ body.home-page {
     --light: #68757d;
   }
 
-  body.home-page #topbar .nav-brand img { filter:brightness(0); }
-  body.home-page #topbar .nav-brand-name { color:#172a3a; }
-
   body.home-page #monthly-announcement,
   body.home-page #programs,
   body.home-page #approach,
@@ -1424,8 +1422,10 @@ body.home-page {
   <div class="top-row">
     <div class="nav-brand-group">
       <a class="nav-brand" href="#home" aria-label="Lilongwe School of Music home">
-        <img src="Monograms/LSM%20Monogram%20white.png" alt="" aria-hidden="true">
-        <span class="nav-brand-name">Lilongwe School<br>of Music</span>
+        <picture class="nav-brand-logo">
+          <source media="(prefers-color-scheme: light)" srcset="Images/Logos/LSM%20Logos/LSM%20Logo%20black.png">
+          <img src="Images/Logos/LSM%20Logos/LSM%20Logo%20white.png" alt="Lilongwe School of Music">
+        </picture>
       </a>
     </div>
     <div class="top-actions">
@@ -1514,7 +1514,7 @@ body.home-page {
   <div class="hero-content">
     <div class="hero-left">
       <img class="hero-monogram" src="Monograms/LSM Monogram (1).png" alt="" aria-hidden="true">
-      <h1 class="hero-title">Lilongwe School <br>of Music</h1>
+      <h1 class="hero-title">Lilongwe<br class="hero-title-mobile-break"> School of Music</h1>
       <p class="hero-tagline">Malawi's Premier Conservatory</p>
       <h2 class="hero-subtitle">Training<br><em>World-Class</em><br>Musicians in Malawi</h2>
       <p class="hero-sub">A conservatory-level institution offering structured instrumental training, vocal studies, ensemble performance, and internationally benchmarked examination preparation.</p>
